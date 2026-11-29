@@ -1,17 +1,25 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-28T01:31:41Z",
+  "generated_at": "2026-11-29T01:31:16Z",
   "timezone": "America/Lima",
   "query_version": "2026-09-14.2",
-  "latest": "2026-11-27",
-  "total_items": 2569,
+  "latest": "2026-11-28",
+  "total_items": 2662,
   "days": [
     {
+      "date": "2026-11-28",
+      "count": 37,
+      "ai_count": 0,
+      "file": "daily/2026-11-28.json",
+      "fetched_at": "2026-11-29T01:31:16Z",
+      "complete": true
+    },
+    {
       "date": "2026-11-27",
-      "count": 28,
+      "count": 84,
       "ai_count": 0,
       "file": "daily/2026-11-27.json",
-      "fetched_at": "2026-11-28T01:31:41Z",
+      "fetched_at": "2026-11-29T01:30:41Z",
       "complete": true
     },
     {
