@@ -1,0 +1,553 @@
+{
+  "schema_version": 1,
+  "date": "2026-11-29",
+  "timezone": "America/Lima",
+  "fetched_at": "2026-11-30T01:31:15Z",
+  "source": {
+    "name": "Europe PMC + PubMed",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "date_field": "FIRST_IDATE",
+    "query": "(((TITLE_ABS:\"mental health\" OR TITLE_ABS:\"mental illness\" OR TITLE_ABS:\"mental disorder*\" OR TITLE_ABS:psychiatr* OR TITLE_ABS:psychosis OR TITLE_ABS:psychotic OR TITLE_ABS:schizophren* OR TITLE_ABS:\"major depressive\" OR TITLE_ABS:suicid* OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"borderline personality\" OR TITLE_ABS:\"attention-deficit\" OR TITLE_ABS:\"attention deficit\" OR TITLE_ABS:adhd OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"alcohol dependence\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"eating disorder*\" OR TITLE_ABS:\"post-traumatic stress\" OR TITLE_ABS:ptsd OR TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"self-harm\" OR TITLE_ABS:\"self harm\") OR (JOURNAL:\"JAMA Psychiatry\" OR JOURNAL:\"World Psychiatry\" OR JOURNAL:\"Schizophrenia Bulletin\" OR JOURNAL:\"Bipolar Disorders\" OR JOURNAL:\"Depression and Anxiety\" OR JOURNAL:\"Journal of Affective Disorders\" OR JOURNAL:\"Psychological Medicine\" OR JOURNAL:\"Acta Psychiatrica Scandinavica\" OR JOURNAL:\"American Journal of Psychiatry\" OR JOURNAL:\"Molecular Psychiatry\" OR JOURNAL:\"BMC Psychiatry\" OR JOURNAL:\"Frontiers in Psychiatry\" OR JOURNAL:\"General Psychiatry\" OR JOURNAL:\"BJPsych Open\" OR JOURNAL:\"Journal of Psychiatric Research\" OR JOURNAL:\"Comprehensive Psychiatry\" OR JOURNAL:\"European Psychiatry\" OR JOURNAL:\"Social Psychiatry and Psychiatric Epidemiology\") OR (ISSN:\"2215-0366\" OR ISSN:\"0007-1250\") OR (TITLE_ABS:Peru* AND (TITLE_ABS:depress* OR TITLE_ABS:anxiety OR TITLE_ABS:\"mental disorders\" OR TITLE_ABS:alcohol)))) AND OPEN_ACCESS:y AND FIRST_IDATE:[2026-11-29 TO 2026-11-29] AND NOT (PUB_TYPE:\"abstract\" OR PUB_TYPE:\"editorial\" OR PUB_TYPE:\"comment\" OR PUB_TYPE:\"letter\" OR PUB_TYPE:\"erratum\" OR PUB_TYPE:\"retraction\" OR PUB_TYPE:\"news\" OR PUB_TYPE:\"article-commentary\")",
+    "hit_count": 41,
+    "accepted": 8,
+    "query_version": "2026-09-14.2",
+    "oa_gate": "Europe PMC isOpenAccess=Y + licencia CC declarada",
+    "europepmc": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "query": "(((TITLE_ABS:\"mental health\" OR TITLE_ABS:\"mental illness\" OR TITLE_ABS:\"mental disorder*\" OR TITLE_ABS:psychiatr* OR TITLE_ABS:psychosis OR TITLE_ABS:psychotic OR TITLE_ABS:schizophren* OR TITLE_ABS:\"major depressive\" OR TITLE_ABS:suicid* OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"borderline personality\" OR TITLE_ABS:\"attention-deficit\" OR TITLE_ABS:\"attention deficit\" OR TITLE_ABS:adhd OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"alcohol dependence\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"eating disorder*\" OR TITLE_ABS:\"post-traumatic stress\" OR TITLE_ABS:ptsd OR TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"self-harm\" OR TITLE_ABS:\"self harm\") OR (JOURNAL:\"JAMA Psychiatry\" OR JOURNAL:\"World Psychiatry\" OR JOURNAL:\"Schizophrenia Bulletin\" OR JOURNAL:\"Bipolar Disorders\" OR JOURNAL:\"Depression and Anxiety\" OR JOURNAL:\"Journal of Affective Disorders\" OR JOURNAL:\"Psychological Medicine\" OR JOURNAL:\"Acta Psychiatrica Scandinavica\" OR JOURNAL:\"American Journal of Psychiatry\" OR JOURNAL:\"Molecular Psychiatry\" OR JOURNAL:\"BMC Psychiatry\" OR JOURNAL:\"Frontiers in Psychiatry\" OR JOURNAL:\"General Psychiatry\" OR JOURNAL:\"BJPsych Open\" OR JOURNAL:\"Journal of Psychiatric Research\" OR JOURNAL:\"Comprehensive Psychiatry\" OR JOURNAL:\"European Psychiatry\" OR JOURNAL:\"Social Psychiatry and Psychiatric Epidemiology\") OR (ISSN:\"2215-0366\" OR ISSN:\"0007-1250\") OR (TITLE_ABS:Peru* AND (TITLE_ABS:depress* OR TITLE_ABS:anxiety OR TITLE_ABS:\"mental disorders\" OR TITLE_ABS:alcohol)))) AND OPEN_ACCESS:y AND FIRST_IDATE:[2026-11-29 TO 2026-11-29] AND NOT (PUB_TYPE:\"abstract\" OR PUB_TYPE:\"editorial\" OR PUB_TYPE:\"comment\" OR PUB_TYPE:\"letter\" OR PUB_TYPE:\"erratum\" OR PUB_TYPE:\"retraction\" OR PUB_TYPE:\"news\" OR PUB_TYPE:\"article-commentary\")",
+      "hit_count": 41
+    },
+    "pubmed": {
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "date_field": "edat",
+      "query": "((\"mental health\"[Title/Abstract] OR \"mental illness\"[Title/Abstract] OR \"mental disorder\"[Title/Abstract] OR psychiatry[Title/Abstract] OR psychiatric[Title/Abstract] OR psychosis[Title/Abstract] OR psychotic[Title/Abstract] OR schizophrenia[Title/Abstract] OR schizophrenic[Title/Abstract] OR \"major depressive\"[Title/Abstract] OR suicide[Title/Abstract] OR suicidal[Title/Abstract] OR \"bipolar disorder\"[Title/Abstract] OR \"borderline personality\"[Title/Abstract] OR \"attention deficit\"[Title/Abstract] OR ADHD[Title/Abstract] OR \"alcohol use disorder\"[Title/Abstract] OR \"substance use disorder\"[Title/Abstract] OR \"eating disorder\"[Title/Abstract] OR \"post-traumatic stress\"[Title/Abstract] OR PTSD[Title/Abstract] OR \"obsessive-compulsive\"[Title/Abstract] OR \"self-harm\"[Title/Abstract]) OR (\"JAMA Psychiatry\"[Journal] OR \"World Psychiatry\"[Journal] OR \"Schizophrenia Bulletin\"[Journal] OR \"Bipolar Disorders\"[Journal] OR \"Depression and Anxiety\"[Journal] OR \"Journal of Affective Disorders\"[Journal] OR \"Psychological Medicine\"[Journal] OR \"Acta Psychiatrica Scandinavica\"[Journal] OR \"American Journal of Psychiatry\"[Journal] OR \"Molecular Psychiatry\"[Journal] OR \"BMC Psychiatry\"[Journal] OR \"Frontiers in Psychiatry\"[Journal] OR \"General Psychiatry\"[Journal] OR \"BJPsych Open\"[Journal] OR \"Journal of Psychiatric Research\"[Journal] OR \"Comprehensive Psychiatry\"[Journal] OR \"European Psychiatry\"[Journal] OR \"Social Psychiatry and Psychiatric Epidemiology\"[Journal]) OR (\"2215-0366\"[ISSN] OR \"0007-1250\"[ISSN]) OR (Peru[Title/Abstract] AND (depression[Title/Abstract] OR anxiety[Title/Abstract] OR \"mental disorders\"[Title/Abstract] OR alcohol[Title/Abstract]))) NOT (\"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"Letter\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Retracted Publication\"[Publication Type] OR \"Retraction of Publication\"[Publication Type] OR \"News\"[Publication Type])",
+      "hit_count": 52,
+      "unresolved_in_europepmc": 52
+    }
+  },
+  "items": [
+    {
+      "key": "PMC:PMC13816149",
+      "epmc_id": "PMC13816149",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13816149",
+      "doi": null,
+      "title": "Mental-Health Facility Stays Among Suicide Decedents in U.S. Jails and Prisons: A Descriptive Analysis of Federal Data, 2010-2019",
+      "authors": "Allam S, Sen A.",
+      "journal": "Cureus",
+      "journal_abbrev": "Cureus",
+      "pub_year": null,
+      "first_publication_date": "2026-11-29",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13816149",
+        "fulltext_html": "https://europepmc.org/articles/PMC13816149",
+        "pdf": "https://europepmc.org/articles/PMC13816149?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "suicide",
+        "public_mental_health",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Mortality",
+        "Suicide",
+        "Mental Health Services",
+        "Correctional Facilities",
+        "Prison Suicide",
+        "Mortality Surveillance",
+        "Custodial Deaths",
+        "Jail Suicide",
+        "Bureau Of Justice Statistics",
+        "Correctional Mortality"
+      ],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13815938",
+      "epmc_id": "PMC13815938",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13815938",
+      "doi": null,
+      "title": "Neuroimmune–metabolic–oxidative pathways and early‐life adversity are associated with neuroticism, brooding, impulsivity and suicidality in first‐episode simple dysmood disorder",
+      "authors": "Tian S, Almulla A, Vasupanrajit A, Tunvirachaisakul C, Niu M, Brinholi F, Semeão L, Michelin A, Matsumoto A, Barbosa D, Carvalho A, Zhang Y, Zhou B, Maes M.",
+      "journal": "General psychiatry",
+      "journal_abbrev": "Gen Psychiatr",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-28",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13815938",
+        "fulltext_html": "https://europepmc.org/articles/PMC13815938",
+        "pdf": "https://europepmc.org/articles/PMC13815938?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "depression",
+        "suicide",
+        "neuroscience"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Antioxidants",
+        "Oxidative stress",
+        "Depression",
+        "Inflammation",
+        "Biomarkers",
+        "Neuroimmune",
+        "Atherogenicity"
+      ],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13815201",
+      "epmc_id": "PMC13815201",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13815201",
+      "doi": null,
+      "title": "Low unit-level work environment levels and their association with patients’ nonaccidental self-injury at discharge in psychiatric hospitals: a cross-sectional multi-centre study",
+      "authors": "Gehri B, Bachnick S, Schwendimann R, Simon M.",
+      "journal": "International journal of nursing studies advances",
+      "journal_abbrev": "Int J Nurs Stud Adv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-03",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13815201",
+        "fulltext_html": "https://europepmc.org/articles/PMC13815201",
+        "pdf": "https://europepmc.org/articles/PMC13815201?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "cross_sectional",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "suicide"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Leadership",
+        "Psychiatric Hospitals",
+        "Staffing Adequacy",
+        "Nonaccidental Self-Injury",
+        "Nursing Foundation For Quality Of Care"
+      ],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13815418",
+      "epmc_id": "PMC13815418",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13815418",
+      "doi": null,
+      "title": "Two layers instead of three: Impaired emotional-bond influence on memory in Chinese individuals with schizophrenia",
+      "authors": "Ma W, Tao Y, Wang X, Tian Y, Chen J, Tian Z, Li M, Cui J, Feng R, Zeng T.",
+      "journal": "Schizophrenia research. Cognition",
+      "journal_abbrev": "Schizophr Res Cogn",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-21",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc-nd",
+        "license_label": "CC BY-NC-ND",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13815418",
+        "fulltext_html": "https://europepmc.org/articles/PMC13815418",
+        "pdf": "https://europepmc.org/articles/PMC13815418?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "psychosis"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Schizophrenia",
+        "Self-reference effect",
+        "Intimacy",
+        "Strength Of The Emotional Bond"
+      ],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13814965",
+      "epmc_id": "PMC13814965",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13814965",
+      "doi": null,
+      "title": "Centering Youth Voice in Psychiatric Residential Treatment Research: Lessons from the Families in Transition Study",
+      "authors": "Berger S, M. Breitenstein S, P. Helsabeck N, Herbell K.",
+      "journal": "Child & adolescent social work journal : C & A",
+      "journal_abbrev": "Child Adolesc Social Work J",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13814965",
+        "fulltext_html": "https://europepmc.org/articles/PMC13814965",
+        "pdf": "https://europepmc.org/articles/PMC13814965?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "child_adolescent",
+        "medical_education"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Feasibility",
+        "Recruitment Barriers",
+        "Youth Voice",
+        "Psychiatric Residential Treatment",
+        "Youth Engagement In Research",
+        "Parent-youth Discrepancies"
+      ],
+      "relevance": {
+        "score": -2,
+        "signals": [
+          "tags:2",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13815352",
+      "epmc_id": "PMC13815352",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13815352",
+      "doi": null,
+      "title": "Day-type-specific physical activity and later mental health in adolescents born preterm in a longitudinal study",
+      "authors": null,
+      "journal": "International journal of clinical and health psychology : IJCHP",
+      "journal_abbrev": "Int J Clin Health Psychol",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13815352",
+        "fulltext_html": "https://europepmc.org/articles/PMC13815352",
+        "pdf": "https://europepmc.org/articles/PMC13815352?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "cohort",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "child_adolescent"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Preterm Birth",
+        "Externalizing Problems",
+        "Internalizing Problems",
+        "Accelerometry",
+        "Moderate-to-vigorous Physical Activity",
+        "Generalized Random Forest"
+      ],
+      "relevance": {
+        "score": -2,
+        "signals": [
+          "tags:1",
+          "strong_design",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "MED:43105982",
+      "epmc_id": "43105982",
+      "source": "MED",
+      "pmid": "43105982",
+      "pmcid": "PMC13814485",
+      "doi": "10.1007/s40501-024-00313-0",
+      "title": "Social Comparison and Mental Health.",
+      "authors": "Arigo D, Bercovitz I, Lapitan E, Gular S.",
+      "journal": "Current treatment options in psychiatry",
+      "journal_abbrev": "Curr Treat Options Psychiatry",
+      "pub_year": 2024,
+      "first_publication_date": "2024-03-02",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.1007/s40501-024-00313-0",
+        "europepmc": "https://europepmc.org/article/MED/43105982",
+        "fulltext_html": "https://europepmc.org/articles/PMC13814485",
+        "pdf": "https://europepmc.org/articles/PMC13814485?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Purpose of review",
+            "text": "Opportunities for social comparison, or self-evaluation relative to others, are increasingly common via technologies such as mobile apps and social media. Comparison is often assumed to be detrimental for mental health, as many studies show negative associations. Yet, the majority of existing studies use weak methods that do little to inform clinical efforts. The goals of this review are to describe advances in methods for studying the impact of social comparisons on mental health and to identify critical next steps to advance treatment."
+          },
+          {
+            "heading": "Recent findings",
+            "text": "Methods such as intensive ambulatory assessment (e.g., ecological momentary assessment), creative approaches to experimental manipulation, and just-in-time adaptive interventions are increasingly popular and reveal the complexity of social comparison's short- and longer-term effects. Findings highlight the need for personalized and context-sensitive approaches to promoting mental health."
+          },
+          {
+            "heading": "Summary",
+            "text": "Historical assumptions about the role of social comparison in mental health outcomes are based on a preponderance of cross-sectional research that offers little to our understanding of mechanistic pathways or effective treatments. As the consequences of comparisons can be negative or positive, in the short and long terms, and can vary within person, there is a pressing need for treatment approaches that address this complexity in context."
+          }
+        ],
+        "text": "Opportunities for social comparison, or self-evaluation relative to others, are increasingly common via technologies such as mobile apps and social media. Comparison is often assumed to be detrimental for mental health, as many studies show negative associations. Yet, the majority of existing studies use weak methods that do little to inform clinical efforts. The goals of this review are to describe advances in methods for studying the impact of social comparisons on mental health and to identify critical next steps to advance treatment.\n\nMethods such as intensive ambulatory assessment (e.g., ecological momentary assessment), creative approaches to experimental manipulation, and just-in-time adaptive interventions are increasingly popular and reveal the complexity of social comparison's short- and longer-term effects. Findings highlight the need for personalized and context-sensitive approaches to promoting mental health.\n\nHistorical assumptions about the role of social comparison in mental health outcomes are based on a preponderance of cross-sectional research that offers little to our understanding of mechanistic pathways or effective treatments. As the consequences of comparisons can be negative or positive, in the short and long terms, and can vary within person, there is a pressing need for treatment approaches that address this complexity in context."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Summary",
+        "text": "Historical assumptions about the role of social comparison in mental health outcomes are based on a preponderance of cross-sectional research that offers little to our understanding of mechanistic pathways or effective treatments. As the consequences of comparisons can be negative or positive, in the short and long terms, and can vary within person, there is a pressing need for treatment approaches that address this complexity in context.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "cross_sectional",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Mental health",
+        "Social Comparison",
+        "Personalization",
+        "Social Media",
+        "Ecological Momentary Assessment",
+        "Treatment Adaptation"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13814921",
+      "epmc_id": "PMC13814921",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13814921",
+      "doi": null,
+      "title": "The effectiveness of a virtual resilience training intervention (XR2ESILIENCE) in promoting resilience and mental health of nurses: protocol for multicentre randomized controlled trial",
+      "authors": "Dalkner N, Pinho L, Lehr D, Barach P, Behrend M, Egger-Lampl S, Hammel I, Hannibal S, Kollmann B, Leung V, Turk E, Pank C, Wanner S, Fonseca C, Lopes M, Alves E, Wessa M.",
+      "journal": "International journal of nursing studies advances",
+      "journal_abbrev": "Int J Nurs Stud Adv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-10-23",
+      "first_index_date": "2026-11-29",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-11-30T01:31:15Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13814921",
+        "fulltext_html": "https://europepmc.org/articles/PMC13814921",
+        "pdf": "https://europepmc.org/articles/PMC13814921?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "protocol",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Virtual reality",
+        "Resilience",
+        "Mental health",
+        "Nurses",
+        "Coping Strategies"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    }
+  ]
+}
