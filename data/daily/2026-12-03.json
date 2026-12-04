@@ -1,0 +1,2550 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-03",
+  "timezone": "America/Lima",
+  "fetched_at": "2026-12-04T01:31:56Z",
+  "source": {
+    "name": "Europe PMC + PubMed",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "date_field": "FIRST_IDATE",
+    "query": "(((TITLE_ABS:\"mental health\" OR TITLE_ABS:\"mental illness\" OR TITLE_ABS:\"mental disorder*\" OR TITLE_ABS:psychiatr* OR TITLE_ABS:psychosis OR TITLE_ABS:psychotic OR TITLE_ABS:schizophren* OR TITLE_ABS:\"major depressive\" OR TITLE_ABS:suicid* OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"borderline personality\" OR TITLE_ABS:\"attention-deficit\" OR TITLE_ABS:\"attention deficit\" OR TITLE_ABS:adhd OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"alcohol dependence\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"eating disorder*\" OR TITLE_ABS:\"post-traumatic stress\" OR TITLE_ABS:ptsd OR TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"self-harm\" OR TITLE_ABS:\"self harm\") OR (JOURNAL:\"JAMA Psychiatry\" OR JOURNAL:\"World Psychiatry\" OR JOURNAL:\"Schizophrenia Bulletin\" OR JOURNAL:\"Bipolar Disorders\" OR JOURNAL:\"Depression and Anxiety\" OR JOURNAL:\"Journal of Affective Disorders\" OR JOURNAL:\"Psychological Medicine\" OR JOURNAL:\"Acta Psychiatrica Scandinavica\" OR JOURNAL:\"American Journal of Psychiatry\" OR JOURNAL:\"Molecular Psychiatry\" OR JOURNAL:\"BMC Psychiatry\" OR JOURNAL:\"Frontiers in Psychiatry\" OR JOURNAL:\"General Psychiatry\" OR JOURNAL:\"BJPsych Open\" OR JOURNAL:\"Journal of Psychiatric Research\" OR JOURNAL:\"Comprehensive Psychiatry\" OR JOURNAL:\"European Psychiatry\" OR JOURNAL:\"Social Psychiatry and Psychiatric Epidemiology\") OR (ISSN:\"2215-0366\" OR ISSN:\"0007-1250\") OR (TITLE_ABS:Peru* AND (TITLE_ABS:depress* OR TITLE_ABS:anxiety OR TITLE_ABS:\"mental disorders\" OR TITLE_ABS:alcohol)))) AND OPEN_ACCESS:y AND FIRST_IDATE:[2026-12-03 TO 2026-12-03] AND NOT (PUB_TYPE:\"abstract\" OR PUB_TYPE:\"editorial\" OR PUB_TYPE:\"comment\" OR PUB_TYPE:\"letter\" OR PUB_TYPE:\"erratum\" OR PUB_TYPE:\"retraction\" OR PUB_TYPE:\"news\" OR PUB_TYPE:\"article-commentary\")",
+    "hit_count": 70,
+    "accepted": 42,
+    "query_version": "2026-09-14.2",
+    "oa_gate": "Europe PMC isOpenAccess=Y + licencia CC declarada",
+    "europepmc": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "query": "(((TITLE_ABS:\"mental health\" OR TITLE_ABS:\"mental illness\" OR TITLE_ABS:\"mental disorder*\" OR TITLE_ABS:psychiatr* OR TITLE_ABS:psychosis OR TITLE_ABS:psychotic OR TITLE_ABS:schizophren* OR TITLE_ABS:\"major depressive\" OR TITLE_ABS:suicid* OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"borderline personality\" OR TITLE_ABS:\"attention-deficit\" OR TITLE_ABS:\"attention deficit\" OR TITLE_ABS:adhd OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"alcohol dependence\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"eating disorder*\" OR TITLE_ABS:\"post-traumatic stress\" OR TITLE_ABS:ptsd OR TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"self-harm\" OR TITLE_ABS:\"self harm\") OR (JOURNAL:\"JAMA Psychiatry\" OR JOURNAL:\"World Psychiatry\" OR JOURNAL:\"Schizophrenia Bulletin\" OR JOURNAL:\"Bipolar Disorders\" OR JOURNAL:\"Depression and Anxiety\" OR JOURNAL:\"Journal of Affective Disorders\" OR JOURNAL:\"Psychological Medicine\" OR JOURNAL:\"Acta Psychiatrica Scandinavica\" OR JOURNAL:\"American Journal of Psychiatry\" OR JOURNAL:\"Molecular Psychiatry\" OR JOURNAL:\"BMC Psychiatry\" OR JOURNAL:\"Frontiers in Psychiatry\" OR JOURNAL:\"General Psychiatry\" OR JOURNAL:\"BJPsych Open\" OR JOURNAL:\"Journal of Psychiatric Research\" OR JOURNAL:\"Comprehensive Psychiatry\" OR JOURNAL:\"European Psychiatry\" OR JOURNAL:\"Social Psychiatry and Psychiatric Epidemiology\") OR (ISSN:\"2215-0366\" OR ISSN:\"0007-1250\") OR (TITLE_ABS:Peru* AND (TITLE_ABS:depress* OR TITLE_ABS:anxiety OR TITLE_ABS:\"mental disorders\" OR TITLE_ABS:alcohol)))) AND OPEN_ACCESS:y AND FIRST_IDATE:[2026-12-03 TO 2026-12-03] AND NOT (PUB_TYPE:\"abstract\" OR PUB_TYPE:\"editorial\" OR PUB_TYPE:\"comment\" OR PUB_TYPE:\"letter\" OR PUB_TYPE:\"erratum\" OR PUB_TYPE:\"retraction\" OR PUB_TYPE:\"news\" OR PUB_TYPE:\"article-commentary\")",
+      "hit_count": 70
+    },
+    "pubmed": {
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "date_field": "edat",
+      "query": "((\"mental health\"[Title/Abstract] OR \"mental illness\"[Title/Abstract] OR \"mental disorder\"[Title/Abstract] OR psychiatry[Title/Abstract] OR psychiatric[Title/Abstract] OR psychosis[Title/Abstract] OR psychotic[Title/Abstract] OR schizophrenia[Title/Abstract] OR schizophrenic[Title/Abstract] OR \"major depressive\"[Title/Abstract] OR suicide[Title/Abstract] OR suicidal[Title/Abstract] OR \"bipolar disorder\"[Title/Abstract] OR \"borderline personality\"[Title/Abstract] OR \"attention deficit\"[Title/Abstract] OR ADHD[Title/Abstract] OR \"alcohol use disorder\"[Title/Abstract] OR \"substance use disorder\"[Title/Abstract] OR \"eating disorder\"[Title/Abstract] OR \"post-traumatic stress\"[Title/Abstract] OR PTSD[Title/Abstract] OR \"obsessive-compulsive\"[Title/Abstract] OR \"self-harm\"[Title/Abstract]) OR (\"JAMA Psychiatry\"[Journal] OR \"World Psychiatry\"[Journal] OR \"Schizophrenia Bulletin\"[Journal] OR \"Bipolar Disorders\"[Journal] OR \"Depression and Anxiety\"[Journal] OR \"Journal of Affective Disorders\"[Journal] OR \"Psychological Medicine\"[Journal] OR \"Acta Psychiatrica Scandinavica\"[Journal] OR \"American Journal of Psychiatry\"[Journal] OR \"Molecular Psychiatry\"[Journal] OR \"BMC Psychiatry\"[Journal] OR \"Frontiers in Psychiatry\"[Journal] OR \"General Psychiatry\"[Journal] OR \"BJPsych Open\"[Journal] OR \"Journal of Psychiatric Research\"[Journal] OR \"Comprehensive Psychiatry\"[Journal] OR \"European Psychiatry\"[Journal] OR \"Social Psychiatry and Psychiatric Epidemiology\"[Journal]) OR (\"2215-0366\"[ISSN] OR \"0007-1250\"[ISSN]) OR (Peru[Title/Abstract] AND (depression[Title/Abstract] OR anxiety[Title/Abstract] OR \"mental disorders\"[Title/Abstract] OR alcohol[Title/Abstract]))) NOT (\"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"Letter\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Retracted Publication\"[Publication Type] OR \"Retraction of Publication\"[Publication Type] OR \"News\"[Publication Type])",
+      "hit_count": 198,
+      "unresolved_in_europepmc": 0
+    }
+  },
+  "items": [
+    {
+      "key": "PMC:PMC13824771",
+      "epmc_id": "PMC13824771",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824771",
+      "doi": null,
+      "title": "Associations between childhood trauma and aggressive behavior in adolescents with major depressive disorder: a cross-sectional study",
+      "authors": "Yang Y, Liu Y, Cheng L, Liu H.",
+      "journal": "Frontiers in psychiatry",
+      "journal_abbrev": "Front Psychiatry",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824771",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824771",
+        "pdf": "https://europepmc.org/articles/PMC13824771?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "cross_sectional",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "depression",
+        "ptsd",
+        "child_adolescent"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Aggressive behavior",
+        "Adolescents",
+        "Major Depressive Disorder",
+        "Childhood Trauma",
+        "Emotional Abuse"
+      ],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824311",
+      "epmc_id": "PMC13824311",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824311",
+      "doi": null,
+      "title": "Mechanisms underlying the role of digital and intelligent mental health services in relation to suicidal ideation among college students: a chain mediation model involving crisis perception and psychological resilience",
+      "authors": "Qiu Y, Lu T.",
+      "journal": "Frontiers in psychology",
+      "journal_abbrev": "Front Psychol",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824311",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824311",
+        "pdf": "https://europepmc.org/articles/PMC13824311?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "suicide",
+        "public_mental_health",
+        "digital"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "College Students",
+        "Suicidal Ideation",
+        "Psychological Resilience",
+        "Crisis Perception",
+        "Digital Mental Health Services"
+      ],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "MED:43122103",
+      "epmc_id": "43122103",
+      "source": "MED",
+      "pmid": "43122103",
+      "pmcid": "PMC13823119",
+      "doi": "10.18103/mra.v13i7.6616",
+      "title": "The Relationship between Religiosity/Spirituality and Mental Health among a Cohort of Women with HIV.",
+      "authors": "Akurati S, Ujunwa K, Abdelrhman SK, Duthely LM.",
+      "journal": "Medical research archives",
+      "journal_abbrev": "Med Res Arch",
+      "pub_year": 2025,
+      "first_publication_date": "2025-07-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.18103/mra.v13i7.6616",
+        "europepmc": "https://europepmc.org/article/MED/43122103",
+        "fulltext_html": "https://europepmc.org/articles/PMC13823119",
+        "pdf": "https://europepmc.org/articles/PMC13823119?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Low mental health status, specifically depression, poses a significant challenge to the management of HIV, as it interferes with treatment adherence and contributes to health decline for individuals with HIV. This burden is particularly pronounced among women with HIV, who often experience a higher prevalence of depression compared to men. Several individual-level, psychosocial factors, including religiosity, spirituality and resilience, have been identified as factors that may mitigate challenges with adherence. We sought, primarily, to understand the relationship between religiosity/spirituality and mental health status, and, secondarily, the relationship between religiosity/spirituality and adherence to HIV care."
+          },
+          {
+            "heading": "Methods",
+            "text": "This cross-sectional study analyzed the association between self-reported religiosity/spirituality and depression and religiosity/spirituality and suppression of HIV viral load, a marker for adherence, among a cohort of (N=54) women with a recent history of HIV care non-adherence. HIV viral load and HIV visit history were extracted from the medical record. Participants receiving care from a South Florida HIV care clinic completed the PHQ-9, which assesses depressive symptoms, and the Connor-Davidson Resilience Scale (CD-RISC-25), which measures individual-level resilience. Religiosity/Spirituality was operationalized using one item of the CD-RISC-25 and dichotomized into Religious/Spiritual and Non-Religious/Spiritual groups. T-tests examined group differences. Statistical models measured the association between religiosity/spirituality and depression, as well as the relationship between religiosity/spirituality and HIV viral load suppression."
+          },
+          {
+            "heading": "Results",
+            "text": "Religious/Spiritual participants had significantly lower PHQ-9 scores (mean = 5.02, SD = 5.53), compared to Non-Religious/Spiritual participants (mean = 11.29, SD = 6.21; p = 0.0188). A significant, negative correlation was found between religiosity/spirituality and PHQ-9 scores (r = -0.357, p = 0.007), with religiosity/spirituality explaining 12.8% of the variance in depression severity. Among Hispanic participants, the difference in PHQ-9 scores by religiosity/spirituality approached significance (p = 0.0574)."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Self-reported religiosity/spirituality was associated with significantly lower depressive symptoms among women with HIV, suggesting that spirituality may be a meaningful psychosocial resource. There was a trend toward HIV viral load suppression for participants who were Religious/Spiritual; the relationship, however, was not significant. Faith-based and spiritually-oriented interventions should be further explored as culturally relevant strategies to support mental health and care adherence for women with HIV; however, further study is needed."
+          }
+        ],
+        "text": "Low mental health status, specifically depression, poses a significant challenge to the management of HIV, as it interferes with treatment adherence and contributes to health decline for individuals with HIV. This burden is particularly pronounced among women with HIV, who often experience a higher prevalence of depression compared to men. Several individual-level, psychosocial factors, including religiosity, spirituality and resilience, have been identified as factors that may mitigate challenges with adherence. We sought, primarily, to understand the relationship between religiosity/spirituality and mental health status, and, secondarily, the relationship between religiosity/spirituality and adherence to HIV care.\n\nThis cross-sectional study analyzed the association between self-reported religiosity/spirituality and depression and religiosity/spirituality and suppression of HIV viral load, a marker for adherence, among a cohort of (N=54) women with a recent history of HIV care non-adherence. HIV viral load and HIV visit history were extracted from the medical record. Participants receiving care from a South Florida HIV care clinic completed the PHQ-9, which assesses depressive symptoms, and the Connor-Davidson Resilience Scale (CD-RISC-25), which measures individual-level resilience. Religiosity/Spirituality was operationalized using one item of the CD-RISC-25 and dichotomized into Religious/Spiritual and Non-Religious/Spiritual groups. T-tests examined group differences. Statistical models measured the association between religiosity/spirituality and depression, as well as the relationship between religiosity/spirituality and HIV viral load suppression.\n\nReligious/Spiritual participants had significantly lower PHQ-9 scores (mean = 5.02, SD = 5.53), compared to Non-Religious/Spiritual participants (mean = 11.29, SD = 6.21; p = 0.0188). A significant, negative correlation was found between religiosity/spirituality and PHQ-9 scores (r = -0.357, p = 0.007), with religiosity/spirituality explaining 12.8% of the variance in depression severity. Among Hispanic participants, the difference in PHQ-9 scores by religiosity/spirituality approached significance (p = 0.0574).\n\nSelf-reported religiosity/spirituality was associated with significantly lower depressive symptoms among women with HIV, suggesting that spirituality may be a meaningful psychosocial resource. There was a trend toward HIV viral load suppression for participants who were Religious/Spiritual; the relationship, however, was not significant. Faith-based and spiritually-oriented interventions should be further explored as culturally relevant strategies to support mental health and care adherence for women with HIV; however, further study is needed."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "Self-reported religiosity/spirituality was associated with significantly lower depressive symptoms among women with HIV, suggesting that spirituality may be a meaningful psychosocial resource. There was a trend toward HIV viral load suppression for participants who were Religious/Spiritual; the relationship, however, was not significant. Faith-based and spiritually-oriented interventions should be further explored as culturally relevant strategies to support mental health and care adherence for women with HIV; however, further study is needed.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "cross_sectional",
+        "confidence": "heuristic"
+      },
+      "sample_size": {
+        "value": 54,
+        "confidence": "heuristic"
+      },
+      "tags": [
+        "depression",
+        "public_mental_health",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826249",
+      "epmc_id": "PMC13826249",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826249",
+      "doi": null,
+      "title": "Hippocampal NAA-Based Metabolite Ratios and Symptom Severity in Medication-Naive Children with ADHD: A Retrospective Exploratory Study",
+      "authors": "Yang L, Li Y, Chen W, Li H, Hu X, Chen M.",
+      "journal": "Neuropsychiatric disease and treatment",
+      "journal_abbrev": "Neuropsychiatr Dis Treat",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826249",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826249",
+        "pdf": "https://europepmc.org/articles/PMC13826249?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "adhd",
+        "child_adolescent",
+        "neuroscience"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Hippocampus",
+        "Attention-deficit/hyperactivity Disorder",
+        "N-acetylaspartate",
+        "Symptom Severity",
+        "Proton Magnetic Resonance Spectroscopy",
+        "Pediatric Neuroimaging"
+      ],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825771",
+      "epmc_id": "PMC13825771",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825771",
+      "doi": null,
+      "title": "Oral health knowledge, beliefs and experiences among outpatients with schizophrenia: a qualitative study",
+      "authors": "Aksoy Yurt F, Isman Haznedaroglu D, Ulu E, Ercan Devrimci E, Turkun M, Demirbas A.",
+      "journal": "BMC oral health",
+      "journal_abbrev": "BMC Oral Health",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc-nd",
+        "license_label": "CC BY-NC-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825771",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825771",
+        "pdf": "https://europepmc.org/articles/PMC13825771?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "qualitative",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "anxiety"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Schizophrenia",
+        "Oral Health",
+        "Qualitative Study",
+        "Dental Anxiety"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825652",
+      "epmc_id": "PMC13825652",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825652",
+      "doi": null,
+      "title": "Inferior thalamic peduncle deep brain stimulation for obsessive-compulsive disorder and major depressive disorder: Short- and long-term outcomes after a mean 7-year follow-up",
+      "authors": "Ponce F, Piedimonte F, Nicolini H, Meza Bautista M, Ramírez Díaz I.",
+      "journal": "Brain & spine",
+      "journal_abbrev": "Brain Spine",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc-nd",
+        "license_label": "CC BY-NC-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825652",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825652",
+        "pdf": "https://europepmc.org/articles/PMC13825652?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "depression",
+        "ocd"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Deep brain stimulation",
+        "Obsessive-compulsive Disorder",
+        "Major Depressive Disorder",
+        "Neuromodulation",
+        "Inferior Thalamic Peduncle"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826953",
+      "epmc_id": "PMC13826953",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826953",
+      "doi": null,
+      "title": "Conversational AI and Psychosis: A Proposed Neurocognitive Framework Involving Anthropomorphism, Predictive Coding, and Delusional Reinforcement",
+      "authors": "Banik P, Arshad H, Khan A, Zhuzha M, Arshad I, Shetty A, Patil S, Rehman R.",
+      "journal": "Cureus",
+      "journal_abbrev": "Cureus",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826953",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826953",
+        "pdf": "https://europepmc.org/articles/PMC13826953?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "narrative_review",
+        "confidence": "pubtype"
+      },
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "digital"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Artificial intelligence",
+        "Psychosis",
+        "Delusion",
+        "Hallucination",
+        "Chatbot",
+        "Large Language Models"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824191",
+      "epmc_id": "PMC13824191",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824191",
+      "doi": null,
+      "title": "Beyond depletion: inositol as a candidate endocrine-metabolic countermeasure in psychotropic drug therapy",
+      "authors": "Di Lorenzo C, Di Lorenzo G.",
+      "journal": "Frontiers in psychiatry",
+      "journal_abbrev": "Front Psychiatry",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824191",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824191",
+        "pdf": "https://europepmc.org/articles/PMC13824191?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "bipolar",
+        "psychopharmacology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Inositol",
+        "Insulin resistance",
+        "metabolic syndrome",
+        "lithium",
+        "Psychotropic Drugs",
+        "Antipsychotics",
+        "Cardiometabolic Risk",
+        "Thyroid Dysfunction"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824171",
+      "epmc_id": "PMC13824171",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824171",
+      "doi": null,
+      "title": "Partial identification of suicide outcome disparities under incomplete recording in United States high school students",
+      "authors": "Guo M, Zhang J.",
+      "journal": "Frontiers in psychology",
+      "journal_abbrev": "Front Psychol",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824171",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824171",
+        "pdf": "https://europepmc.org/articles/PMC13824171?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "suicide",
+        "child_adolescent"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Partial Identification",
+        "Survey Measurement",
+        "Adolescent Mental Health",
+        "Incomplete Outcome Recording",
+        "Suicide Related Outcomes"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13823476",
+      "epmc_id": "PMC13823476",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13823476",
+      "doi": null,
+      "title": "The relationship between internet addiction and adolescent non-suicidal self-injury and suicidal ideation: a moderated mediation model",
+      "authors": "Lan X, Liu Y, Ye H, Ma X, Zeng L, Xia T.",
+      "journal": "Frontiers in psychology",
+      "journal_abbrev": "Front Psychol",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13823476",
+        "fulltext_html": "https://europepmc.org/articles/PMC13823476",
+        "pdf": "https://europepmc.org/articles/PMC13823476?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "suicide",
+        "child_adolescent"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Adolescents",
+        "Suicidal Ideation",
+        "Internet Addiction",
+        "Self-derogation",
+        "Non-suicidal Self-injury",
+        "Harsh Parenting"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13827101",
+      "epmc_id": "PMC13827101",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13827101",
+      "doi": null,
+      "title": "Combined acupuncture and cognitive behavioral therapy for major depressive disorder: study protocol for a randomized controlled trial",
+      "authors": "Jiang M, Man Z, Hu J, Yang J, Shen H, Wang Y, Fu Q, Li Y, Liu H, Shi Z, Lu W.",
+      "journal": "Frontiers in public health",
+      "journal_abbrev": "Front Public Health",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "methods-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13827101",
+        "fulltext_html": "https://europepmc.org/articles/PMC13827101",
+        "pdf": "https://europepmc.org/articles/PMC13827101?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "protocol",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "depression",
+        "psychotherapy"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Acupuncture",
+        "Randomized controlled trial",
+        "Cognitive Behavioral Therapy",
+        "Major Depressive Disorder",
+        "Sertraline"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13823756",
+      "epmc_id": "PMC13823756",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13823756",
+      "doi": null,
+      "title": "Acute Effects of Single Dose Second-generation Antipsychotic Medication on Saccades and Smooth Pursuit Eye Movements in Drug-free Schizophrenia Spectrum Disorder",
+      "authors": "Tom A, Sain V, Verma R.",
+      "journal": "Indian journal of psychological medicine",
+      "journal_abbrev": "Indian J Psychol Med",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-30",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13823756",
+        "fulltext_html": "https://europepmc.org/articles/PMC13823756",
+        "pdf": "https://europepmc.org/articles/PMC13823756?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "psychopharmacology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Eye movements",
+        "antipsychotic agents",
+        "olanzapine",
+        "Eye-tracking Technology",
+        "Schizophrenia Spectrum And Other Psychotic Disorders"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824766",
+      "epmc_id": "PMC13824766",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824766",
+      "doi": null,
+      "title": "Peripheral Higher Levels of C-Reactive Protein are Associated with Stroop Performance Improvement in First-Episode Schizophrenia",
+      "authors": "Lv J, Zhang G, Cao Y, He Y, Zhao J.",
+      "journal": "Neuropsychiatric disease and treatment",
+      "journal_abbrev": "Neuropsychiatr Dis Treat",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824766",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824766",
+        "pdf": "https://europepmc.org/articles/PMC13824766?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "neuroscience"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Schizophrenia",
+        "Risperidone",
+        "C-reactive Protein",
+        "Stroop Performance",
+        "Inflammatory Subtype Hypothesis"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13827462",
+      "epmc_id": "PMC13827462",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13827462",
+      "doi": null,
+      "title": "Resting-state electroencephalography microstates in antipsychotic-naïve individuals across the psychosis spectrum",
+      "authors": "Kristensen T, Mager F, van Dellen E, Dominicus L, Nielsen M, Bojesen K, Lemvigh C, Sørensen M, Nordholm D, Fagerlund B, Nordentoft M, Glenthøj L, Glenthøj B, Oranje B, Hansen L, Ebdrup B, Ambrosen K.",
+      "journal": "PloS one",
+      "journal_abbrev": "PLoS One",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13827462",
+        "fulltext_html": "https://europepmc.org/articles/PMC13827462",
+        "pdf": "https://europepmc.org/articles/PMC13827462?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "psychopharmacology"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826602",
+      "epmc_id": "PMC13826602",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826602",
+      "doi": null,
+      "title": "Excitation/Inhibition Balance in People at Clinical High Risk for Psychosis: A Functional MRI Study",
+      "authors": null,
+      "journal": "bioRxiv : the preprint server for biology",
+      "journal_abbrev": "bioRxiv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-25",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826602",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826602",
+        "pdf": null
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "neuroscience"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826645",
+      "epmc_id": "PMC13826645",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826645",
+      "doi": null,
+      "title": "Eating disorder phenotypes differ in their genetic relationships with impulsivity facets",
+      "authors": null,
+      "journal": "medRxiv",
+      "journal_abbrev": null,
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nd",
+        "license_label": "CC BY-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826645",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826645",
+        "pdf": "https://europepmc.org/articles/PMC13826645?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "eating",
+        "neuroscience"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825819",
+      "epmc_id": "PMC13825819",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825819",
+      "doi": null,
+      "title": "Post-pandemic Divergent Trends in Firearm Homicide and Suicide Across Demographic and Urbanization Strata in the United States: A National Ecological Study (2018-2024)",
+      "authors": "Infante P, Moron Soto Y, Bouza Rodriguez C, Alcantu Reyes A, Rivero Rosabales N, Montano Diaz G, Morales Fernández M, Garcia Silva Y, Suarez Hernandez L.",
+      "journal": "Cureus",
+      "journal_abbrev": "Cureus",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825819",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825819",
+        "pdf": "https://europepmc.org/articles/PMC13825819?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "suicide"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Demographics",
+        "Social Disparities",
+        "Firearm Homicides",
+        "Covid-19 Pandemic",
+        "Firearm Suicides"
+      ],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824204",
+      "epmc_id": "PMC13824204",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824204",
+      "doi": null,
+      "title": "Perspectives and experiences of people with bipolar disorder on behavioral management during hospitalization for acute mania: a qualitative study",
+      "authors": "Chanhom P, Anantapong K, Aunjitsakul W.",
+      "journal": "Frontiers in psychiatry",
+      "journal_abbrev": "Front Psychiatry",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824204",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824204",
+        "pdf": "https://europepmc.org/articles/PMC13824204?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "qualitative",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "bipolar"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Bipolar disorder",
+        "Hospitalization",
+        "Aggression",
+        "Mood Disorders",
+        "Qualitative Research"
+      ],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824668",
+      "epmc_id": "PMC13824668",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824668",
+      "doi": null,
+      "title": "Proteomics‐derived organ‐specific ageing in the associations of loneliness and social isolation with incident depression",
+      "authors": "Qi X, Cheng S, Liu L, Pan C, Wei W, Gou Y, Cheng B, Zhang F.",
+      "journal": "General psychiatry",
+      "journal_abbrev": "Gen Psychiatr",
+      "pub_year": 2026,
+      "first_publication_date": "2026-12-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824668",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824668",
+        "pdf": "https://europepmc.org/articles/PMC13824668?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "depression"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Depression",
+        "Loneliness",
+        "Social Isolation",
+        "Organ Ageing"
+      ],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824492",
+      "epmc_id": "PMC13824492",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824492",
+      "doi": null,
+      "title": "Age-Dependent Cerebellar Structural, Neuroinflammatory, and Metabolic Alterations in Spontaneously Hypertensive Rats: Implications for ADHD Neurodevelopmental Pathophysiology",
+      "authors": "Bogdańska-Chomczyk E, Wojtacha P, Huang A, Kozłowska A.",
+      "journal": "Journal of inflammation research",
+      "journal_abbrev": "J Inflamm Res",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824492",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824492",
+        "pdf": "https://europepmc.org/articles/PMC13824492?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "adhd"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Rat",
+        "Biochemical markers",
+        "ADHD",
+        "Cerebellar Abnormalities"
+      ],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826245",
+      "epmc_id": "PMC13826245",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826245",
+      "doi": null,
+      "title": "Latent Mental Health Profiles and Their Associations with Psychological Factors Among Undergraduate Nursing Students: A Bayesian Network Analysis",
+      "authors": "Shen X, Wang J, Huang F, Yang H, Zou Z, Shen W, Wu Y.",
+      "journal": "Psychology research and behavior management",
+      "journal_abbrev": "Psychol Res Behav Manag",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826245",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826245",
+        "pdf": "https://europepmc.org/articles/PMC13826245?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "symptom_networks"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Bayesian network",
+        "Mental health",
+        "Nursing Undergraduates",
+        "Potential Profile Analysis"
+      ],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826505",
+      "epmc_id": "PMC13826505",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826505",
+      "doi": null,
+      "title": "Epstein–Barr Virus Load in Lymphoblastoid Cell Lines and Its Association with Schizophrenia",
+      "authors": null,
+      "journal": "bioRxiv : the preprint server for biology",
+      "journal_abbrev": "bioRxiv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-26",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc-nd",
+        "license_label": "CC BY-NC-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826505",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826505",
+        "pdf": "https://europepmc.org/articles/PMC13826505?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "psychosis"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826478",
+      "epmc_id": "PMC13826478",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826478",
+      "doi": null,
+      "title": "Gaze and Pupil Patterns in ADHD and ASD during Naturalistic Viewing",
+      "authors": null,
+      "journal": "bioRxiv : the preprint server for biology",
+      "journal_abbrev": "bioRxiv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826478",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826478",
+        "pdf": null
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "adhd"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826445",
+      "epmc_id": "PMC13826445",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826445",
+      "doi": null,
+      "title": "Information Content of Cortical Recordings During Deep Brain Stimulation in Obsessive-Compulsive Disorder",
+      "authors": null,
+      "journal": "bioRxiv : the preprint server for biology",
+      "journal_abbrev": "bioRxiv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-26",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nd",
+        "license_label": "CC BY-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826445",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826445",
+        "pdf": "https://europepmc.org/articles/PMC13826445?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "ocd"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826783",
+      "epmc_id": "PMC13826783",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826783",
+      "doi": null,
+      "title": "MedDx, a training-free AI phenotyping model, identifies alcohol use disorder in cirrhosis with hepatologist-level agreement",
+      "authors": null,
+      "journal": "medRxiv",
+      "journal_abbrev": null,
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-27",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826783",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826783",
+        "pdf": "https://europepmc.org/articles/PMC13826783?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "alcohol"
+      ],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": 1,
+        "signals": [
+          "tags:1"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825603",
+      "epmc_id": "PMC13825603",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825603",
+      "doi": null,
+      "title": "Coping styles, social support, and psychiatric symptoms in parents of children with duchenne muscular dystrophy",
+      "authors": "Arslan B, Öz F, Tunç A, Öztürk D, Sönmez F, Karaduman A.",
+      "journal": "BMC psychology",
+      "journal_abbrev": "BMC Psychol",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc-nd",
+        "license_label": "CC BY-NC-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825603",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825603",
+        "pdf": "https://europepmc.org/articles/PMC13825603?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "child_adolescent"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Parents",
+        "Mental health",
+        "Duchenne muscular dystrophy",
+        "Social Support",
+        "Coping Styles",
+        "Psychiatric Symptoms"
+      ],
+      "relevance": {
+        "score": -3,
+        "signals": [
+          "tags:1",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824001",
+      "epmc_id": "PMC13824001",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824001",
+      "doi": null,
+      "title": "Teacher–student co-positive experience and the peer victimization–loneliness–problematic internet use association in Chinese adolescents: a multilevel moderated mediation study",
+      "authors": "Zhang Z.",
+      "journal": "Frontiers in psychiatry",
+      "journal_abbrev": "Front Psychiatry",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824001",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824001",
+        "pdf": "https://europepmc.org/articles/PMC13824001?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "child_adolescent"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Loneliness",
+        "Peer Victimization",
+        "Problematic Internet Use",
+        "Multilevel Moderated Mediation",
+        "Relational Classroom Climate",
+        "Teacher–Student Co-Positive Experience"
+      ],
+      "relevance": {
+        "score": -3,
+        "signals": [
+          "tags:1",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13823691",
+      "epmc_id": "PMC13823691",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13823691",
+      "doi": null,
+      "title": "Relational threats and school connectedness in adolescent poor mental health using repeated cross-sectional U.S. YRBS data and locked temporal validation",
+      "authors": "Zhang W, Liu W, Liu L, Chu Q.",
+      "journal": "Frontiers in public health",
+      "journal_abbrev": "Front Public Health",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13823691",
+        "fulltext_html": "https://europepmc.org/articles/PMC13823691",
+        "pdf": "https://europepmc.org/articles/PMC13823691?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "cross_sectional",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "child_adolescent"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Bullying",
+        "Cyberbullying",
+        "Adolescent Mental Health",
+        "Health Equity",
+        "Youth Risk Behavior Survey",
+        "School Connectedness",
+        "Temporal Validation",
+        "Concurrent Risk Stratification"
+      ],
+      "relevance": {
+        "score": -3,
+        "signals": [
+          "tags:1",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13785908",
+      "epmc_id": "PMC13785908",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13785908",
+      "doi": null,
+      "title": "Information management and decision-making in child and adolescent mental health services in a low-resource healthcare setting",
+      "authors": "Steenkamp I, Chipps J, Peltonen L.",
+      "journal": "Journal of health organization and management",
+      "journal_abbrev": "J Health Organ Manag",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13785908",
+        "fulltext_html": "https://europepmc.org/articles/PMC13785908",
+        "pdf": "https://europepmc.org/articles/PMC13785908?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "child_adolescent",
+        "public_mental_health"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Information management",
+        "Health Information Systems",
+        "Child And Adolescent Mental Health Services",
+        "Operational Decision-making",
+        "Low-Resource Healthcare Settings",
+        "Camhs Professionals"
+      ],
+      "relevance": {
+        "score": -3,
+        "signals": [
+          "tags:1",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825796",
+      "epmc_id": "PMC13825796",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825796",
+      "doi": null,
+      "title": "Mental health experiences and associated factors among first-year international students in higher education: a scoping review",
+      "authors": "Rudakova K, Khalili A, Lal S.",
+      "journal": "BMC psychology",
+      "journal_abbrev": "BMC Psychol",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825796",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825796",
+        "pdf": "https://europepmc.org/articles/PMC13825796?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "scoping_review",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Mental health",
+        "Higher Education",
+        "Well-being",
+        "Scoping Review",
+        "First-Year International Students"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825164",
+      "epmc_id": "PMC13825164",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825164",
+      "doi": null,
+      "title": "Association Between Targeted Early EKG Ordering and Emergency Department Length of Stay Among Psychiatric Patients in Southern New Jersey: A Retrospective Study",
+      "authors": "Parry A, Frias A, Baird J.",
+      "journal": "Cureus",
+      "journal_abbrev": "Cureus",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825164",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825164",
+        "pdf": "https://europepmc.org/articles/PMC13825164?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Medical Clearance",
+        "Workflow Solutions",
+        "Behavioral Emergencies",
+        "Ed Length Of Stay",
+        "Onboarding Improvement"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826914",
+      "epmc_id": "PMC13826914",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826914",
+      "doi": null,
+      "title": "Building trust in mental health models using explainability",
+      "authors": "Usman S.",
+      "journal": "Frontiers in medicine",
+      "journal_abbrev": "Front Med (Lausanne)",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826914",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826914",
+        "pdf": "https://europepmc.org/articles/PMC13826914?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "digital"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Lime",
+        "Machine Learning",
+        "Student Mental Health",
+        "Shap",
+        "Explainable Artificial Intelligence",
+        "Trustworthy Ai",
+        "Mental Health Prediction"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824460",
+      "epmc_id": "PMC13824460",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824460",
+      "doi": null,
+      "title": "Fear of war threats, job insecurity, and mental health among university students in non-war zones with the moderating role of psychological resilience",
+      "authors": "Badri S, Ismail A, Hoh C, Halim R, Zulkarnain N.",
+      "journal": "Frontiers in psychology",
+      "journal_abbrev": "Front Psychol",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824460",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824460",
+        "pdf": "https://europepmc.org/articles/PMC13824460?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Resilience",
+        "Mental health",
+        "university students",
+        "Job Insecurity",
+        "War Threats"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824364",
+      "epmc_id": "PMC13824364",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824364",
+      "doi": null,
+      "title": "How peer connection patterns shape mental health among university students: mechanism identification, pathway comparison, and contextual boundary conditions",
+      "authors": "Zhang Y.",
+      "journal": "Frontiers in psychology",
+      "journal_abbrev": "Front Psychol",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824364",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824364",
+        "pdf": "https://europepmc.org/articles/PMC13824364?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Mental health",
+        "Self-efficacy",
+        "Emotion Regulation",
+        "Latent Profile Analysis",
+        "Chained Mediation",
+        "Peer Connection Patterns"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13824197",
+      "epmc_id": "PMC13824197",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13824197",
+      "doi": null,
+      "title": "To what extent do English local authorities measure the mental health co-benefits of local climate interventions? Findings of a policy analysis and stakeholder workshop",
+      "authors": "Anderson L, Jordan M, Whitmee S, Banks Gross Z, Garrott K, Albers P, Asker C, Wheeler B.",
+      "journal": "Frontiers in public health",
+      "journal_abbrev": "Front Public Health",
+      "pub_year": null,
+      "first_publication_date": "2026-12-03",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13824197",
+        "fulltext_html": "https://europepmc.org/articles/PMC13824197",
+        "pdf": "https://europepmc.org/articles/PMC13824197?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "public_mental_health"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Climate change",
+        "Mental health",
+        "Public Health",
+        "Climate Adaptation",
+        "Health Co-benefits",
+        "Net Zero"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825576",
+      "epmc_id": "PMC13825576",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825576",
+      "doi": null,
+      "title": "Factors associated with emergency department length of stay in psychiatric emergencies: a four-year operational analysis of a regional psychiatric emergency medical center in Korea",
+      "authors": "Kim J, Kang D, Lee J, Jung H, Choi J, Kim H, Song K, Yoo S.",
+      "journal": "International journal of mental health systems",
+      "journal_abbrev": "Int J Ment Health Syst",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc-nd",
+        "license_label": "CC BY-NC-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825576",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825576",
+        "pdf": "https://europepmc.org/articles/PMC13825576?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "public_mental_health"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Korea",
+        "Emergency Department",
+        "Mental Health System",
+        "Psychiatric Emergency",
+        "Length Of Stay (Los)",
+        "Psychiatric Emergency Medical Center (Pemc)"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825574",
+      "epmc_id": "PMC13825574",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825574",
+      "doi": null,
+      "title": "Use of the consolidated framework for implementation research to understand the barriers and facilitators for mental health service delivery during health system restructuring and COVID-19 in low-resource settings",
+      "authors": "Neupane M, Rai S, Gurung D, Magar J, Singh R, Sharma S, Sharma B, Khadka K, Adhikari R, Gautam K, Luitel N, Kohrt B.",
+      "journal": "International journal of mental health systems",
+      "journal_abbrev": "Int J Ment Health Syst",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc-nd",
+        "license_label": "CC BY-NC-ND",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825574",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825574",
+        "pdf": "https://europepmc.org/articles/PMC13825574?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "public_mental_health"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Developing Countries",
+        "Community Mental Health Services",
+        "Implementation Science",
+        "Community Health Systems",
+        "Covid-19"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13825906",
+      "epmc_id": "PMC13825906",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13825906",
+      "doi": null,
+      "title": "Understanding opportunities for mental health technologies among “Gen Z” and “Millennial” Asian Americans: Insights from focus groups",
+      "authors": "Bautista J, Wong N, Poola N, Reddy M, Schueller S.",
+      "journal": "Internet interventions",
+      "journal_abbrev": "Internet Interv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-19",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13825906",
+        "fulltext_html": "https://europepmc.org/articles/PMC13825906",
+        "pdf": "https://europepmc.org/articles/PMC13825906?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "qualitative",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "digital"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Cultural Identity",
+        "Mhealth",
+        "Digital Mental Health"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13819516",
+      "epmc_id": "PMC13819516",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13819516",
+      "doi": null,
+      "title": "Unlocking New Avenues in Inpatient Care: The Digital Mental Health transformation in India Abriendo nuevas vías en la atención hospitalaria: la transformación de la salud mental digital en la India Abrindo novos caminhos na assistência hospitalar: a transformação da saúde mental digital na Índia",
+      "authors": "Devulkar N, Pottal Ray S, Salve P, Nadaf H, Jabade M.",
+      "journal": "Investigacion y educacion en enfermeria",
+      "journal_abbrev": "Invest Educ Enferm",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "review-article",
+        "Review",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13819516",
+        "fulltext_html": "https://europepmc.org/articles/PMC13819516",
+        "pdf": "https://europepmc.org/articles/PMC13819516?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": {
+        "id": "narrative_review",
+        "confidence": "pubtype"
+      },
+      "sample_size": null,
+      "tags": [
+        "digital"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Mental health",
+        "Telemedicine",
+        "Telepsychiatry",
+        "Salud Mental",
+        "Telemedicina",
+        "Hospitalized Patients",
+        "Pacientes Hospitalizados",
+        "Psychiatry.",
+        "Saúde Mental",
+        "Telepsiquiatría",
+        "Psiquiatria.",
+        "Psiquiatría.",
+        "Telepsiquiatria"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13827448",
+      "epmc_id": "PMC13827448",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13827448",
+      "doi": null,
+      "title": "Listening as an Act: The Constitution of the Clinical Object in the Psychiatric Encounter",
+      "authors": "Júnior A.",
+      "journal": "Journal of evaluation in clinical practice",
+      "journal_abbrev": "J Eval Clin Pract",
+      "pub_year": 2026,
+      "first_publication_date": "2026-12-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13827448",
+        "fulltext_html": "https://europepmc.org/articles/PMC13827448",
+        "pdf": "https://europepmc.org/articles/PMC13827448?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Clinical Judgement",
+        "Psychiatric Emergency",
+        "Person‐centred Care",
+        "Phenomenology Of The Clinical Encounter",
+        "Second‐Person Understanding"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826266",
+      "epmc_id": "PMC13826266",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826266",
+      "doi": null,
+      "title": "Cognitive and Social Functioning During 24 Weeks of Virtual Reality Social Skills Training in Psychiatric Day Care: A Prospective Observational Study",
+      "authors": "Koshikawa Y, Takano S, Kiku N, Shimizu T, Kato M, Takekita Y.",
+      "journal": "Neuropsychiatric disease and treatment",
+      "journal_abbrev": "Neuropsychiatr Dis Treat",
+      "pub_year": 2026,
+      "first_publication_date": "2026-01-01",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826266",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826266",
+        "pdf": "https://europepmc.org/articles/PMC13826266?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [
+        "Virtual reality",
+        "Social Skills Training",
+        "Social Functioning",
+        "Psychiatric Rehabilitation",
+        "Cognitive Enhancement",
+        "Simulator Sickness"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "PMC:PMC13826791",
+      "epmc_id": "PMC13826791",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13826791",
+      "doi": null,
+      "title": "Pain and Mental Health Patterns in Adults With a History of Cancer",
+      "authors": null,
+      "journal": "Research square",
+      "journal_abbrev": "Res Sq",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-23",
+      "first_index_date": "2026-12-03",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-04T01:31:56Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13826791",
+        "fulltext_html": "https://europepmc.org/articles/PMC13826791",
+        "pdf": "https://europepmc.org/articles/PMC13826791?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [],
+      "mesh_major": [],
+      "keywords": [],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    }
+  ]
+}
