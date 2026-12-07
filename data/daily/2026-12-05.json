@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-05",
   "timezone": "America/Lima",
-  "fetched_at": "2026-12-06T01:31:05Z",
+  "fetched_at": "2026-12-07T01:30:42Z",
   "source": {
     "name": "Europe PMC + PubMed",
     "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
