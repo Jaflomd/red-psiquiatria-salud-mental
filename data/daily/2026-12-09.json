@@ -1,0 +1,1489 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "timezone": "America/Lima",
+  "fetched_at": "2026-12-10T01:40:53Z",
+  "source": {
+    "name": "Europe PMC + PubMed",
+    "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+    "date_field": "FIRST_IDATE",
+    "query": "(((TITLE_ABS:\"mental health\" OR TITLE_ABS:\"mental illness\" OR TITLE_ABS:\"mental disorder*\" OR TITLE_ABS:psychiatr* OR TITLE_ABS:psychosis OR TITLE_ABS:psychotic OR TITLE_ABS:schizophren* OR TITLE_ABS:\"major depressive\" OR TITLE_ABS:suicid* OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"borderline personality\" OR TITLE_ABS:\"attention-deficit\" OR TITLE_ABS:\"attention deficit\" OR TITLE_ABS:adhd OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"alcohol dependence\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"eating disorder*\" OR TITLE_ABS:\"post-traumatic stress\" OR TITLE_ABS:ptsd OR TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"self-harm\" OR TITLE_ABS:\"self harm\") OR (JOURNAL:\"JAMA Psychiatry\" OR JOURNAL:\"World Psychiatry\" OR JOURNAL:\"Schizophrenia Bulletin\" OR JOURNAL:\"Bipolar Disorders\" OR JOURNAL:\"Depression and Anxiety\" OR JOURNAL:\"Journal of Affective Disorders\" OR JOURNAL:\"Psychological Medicine\" OR JOURNAL:\"Acta Psychiatrica Scandinavica\" OR JOURNAL:\"American Journal of Psychiatry\" OR JOURNAL:\"Molecular Psychiatry\" OR JOURNAL:\"BMC Psychiatry\" OR JOURNAL:\"Frontiers in Psychiatry\" OR JOURNAL:\"General Psychiatry\" OR JOURNAL:\"BJPsych Open\" OR JOURNAL:\"Journal of Psychiatric Research\" OR JOURNAL:\"Comprehensive Psychiatry\" OR JOURNAL:\"European Psychiatry\" OR JOURNAL:\"Social Psychiatry and Psychiatric Epidemiology\") OR (ISSN:\"2215-0366\" OR ISSN:\"0007-1250\") OR (TITLE_ABS:Peru* AND (TITLE_ABS:depress* OR TITLE_ABS:anxiety OR TITLE_ABS:\"mental disorders\" OR TITLE_ABS:alcohol)))) AND OPEN_ACCESS:y AND FIRST_IDATE:[2026-12-09 TO 2026-12-09] AND NOT (PUB_TYPE:\"abstract\" OR PUB_TYPE:\"editorial\" OR PUB_TYPE:\"comment\" OR PUB_TYPE:\"letter\" OR PUB_TYPE:\"erratum\" OR PUB_TYPE:\"retraction\" OR PUB_TYPE:\"news\" OR PUB_TYPE:\"article-commentary\")",
+    "hit_count": 55,
+    "accepted": 15,
+    "query_version": "2026-09-14.2",
+    "oa_gate": "Europe PMC isOpenAccess=Y + licencia CC declarada",
+    "europepmc": {
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "query": "(((TITLE_ABS:\"mental health\" OR TITLE_ABS:\"mental illness\" OR TITLE_ABS:\"mental disorder*\" OR TITLE_ABS:psychiatr* OR TITLE_ABS:psychosis OR TITLE_ABS:psychotic OR TITLE_ABS:schizophren* OR TITLE_ABS:\"major depressive\" OR TITLE_ABS:suicid* OR TITLE_ABS:\"bipolar disorder\" OR TITLE_ABS:\"borderline personality\" OR TITLE_ABS:\"attention-deficit\" OR TITLE_ABS:\"attention deficit\" OR TITLE_ABS:adhd OR TITLE_ABS:\"alcohol use disorder\" OR TITLE_ABS:\"alcohol dependence\" OR TITLE_ABS:\"substance use disorder\" OR TITLE_ABS:\"eating disorder*\" OR TITLE_ABS:\"post-traumatic stress\" OR TITLE_ABS:ptsd OR TITLE_ABS:\"obsessive-compulsive\" OR TITLE_ABS:\"self-harm\" OR TITLE_ABS:\"self harm\") OR (JOURNAL:\"JAMA Psychiatry\" OR JOURNAL:\"World Psychiatry\" OR JOURNAL:\"Schizophrenia Bulletin\" OR JOURNAL:\"Bipolar Disorders\" OR JOURNAL:\"Depression and Anxiety\" OR JOURNAL:\"Journal of Affective Disorders\" OR JOURNAL:\"Psychological Medicine\" OR JOURNAL:\"Acta Psychiatrica Scandinavica\" OR JOURNAL:\"American Journal of Psychiatry\" OR JOURNAL:\"Molecular Psychiatry\" OR JOURNAL:\"BMC Psychiatry\" OR JOURNAL:\"Frontiers in Psychiatry\" OR JOURNAL:\"General Psychiatry\" OR JOURNAL:\"BJPsych Open\" OR JOURNAL:\"Journal of Psychiatric Research\" OR JOURNAL:\"Comprehensive Psychiatry\" OR JOURNAL:\"European Psychiatry\" OR JOURNAL:\"Social Psychiatry and Psychiatric Epidemiology\") OR (ISSN:\"2215-0366\" OR ISSN:\"0007-1250\") OR (TITLE_ABS:Peru* AND (TITLE_ABS:depress* OR TITLE_ABS:anxiety OR TITLE_ABS:\"mental disorders\" OR TITLE_ABS:alcohol)))) AND OPEN_ACCESS:y AND FIRST_IDATE:[2026-12-09 TO 2026-12-09] AND NOT (PUB_TYPE:\"abstract\" OR PUB_TYPE:\"editorial\" OR PUB_TYPE:\"comment\" OR PUB_TYPE:\"letter\" OR PUB_TYPE:\"erratum\" OR PUB_TYPE:\"retraction\" OR PUB_TYPE:\"news\" OR PUB_TYPE:\"article-commentary\")",
+      "hit_count": 55
+    },
+    "pubmed": {
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+      "date_field": "edat",
+      "query": "((\"mental health\"[Title/Abstract] OR \"mental illness\"[Title/Abstract] OR \"mental disorder\"[Title/Abstract] OR psychiatry[Title/Abstract] OR psychiatric[Title/Abstract] OR psychosis[Title/Abstract] OR psychotic[Title/Abstract] OR schizophrenia[Title/Abstract] OR schizophrenic[Title/Abstract] OR \"major depressive\"[Title/Abstract] OR suicide[Title/Abstract] OR suicidal[Title/Abstract] OR \"bipolar disorder\"[Title/Abstract] OR \"borderline personality\"[Title/Abstract] OR \"attention deficit\"[Title/Abstract] OR ADHD[Title/Abstract] OR \"alcohol use disorder\"[Title/Abstract] OR \"substance use disorder\"[Title/Abstract] OR \"eating disorder\"[Title/Abstract] OR \"post-traumatic stress\"[Title/Abstract] OR PTSD[Title/Abstract] OR \"obsessive-compulsive\"[Title/Abstract] OR \"self-harm\"[Title/Abstract]) OR (\"JAMA Psychiatry\"[Journal] OR \"World Psychiatry\"[Journal] OR \"Schizophrenia Bulletin\"[Journal] OR \"Bipolar Disorders\"[Journal] OR \"Depression and Anxiety\"[Journal] OR \"Journal of Affective Disorders\"[Journal] OR \"Psychological Medicine\"[Journal] OR \"Acta Psychiatrica Scandinavica\"[Journal] OR \"American Journal of Psychiatry\"[Journal] OR \"Molecular Psychiatry\"[Journal] OR \"BMC Psychiatry\"[Journal] OR \"Frontiers in Psychiatry\"[Journal] OR \"General Psychiatry\"[Journal] OR \"BJPsych Open\"[Journal] OR \"Journal of Psychiatric Research\"[Journal] OR \"Comprehensive Psychiatry\"[Journal] OR \"European Psychiatry\"[Journal] OR \"Social Psychiatry and Psychiatric Epidemiology\"[Journal]) OR (\"2215-0366\"[ISSN] OR \"0007-1250\"[ISSN]) OR (Peru[Title/Abstract] AND (depression[Title/Abstract] OR anxiety[Title/Abstract] OR \"mental disorders\"[Title/Abstract] OR alcohol[Title/Abstract]))) NOT (\"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"Letter\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Retracted Publication\"[Publication Type] OR \"Retraction of Publication\"[Publication Type] OR \"News\"[Publication Type])",
+      "hit_count": 262,
+      "unresolved_in_europepmc": 44
+    }
+  },
+  "items": [
+    {
+      "key": "MED:43156411",
+      "epmc_id": "43156411",
+      "source": "MED",
+      "pmid": "43156411",
+      "pmcid": "PMC13844328",
+      "doi": "10.3389/fpubh.2026.1828148",
+      "title": "Heterogeneity of resilience profiles and their associations with suicidal ideation and suicide attempts among young adults.",
+      "authors": "Chen H, Chen H, Yin F, Liu J, Xu J, Jin J.",
+      "journal": "Frontiers in public health",
+      "journal_abbrev": "Front Public Health",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fpubh.2026.1828148",
+        "europepmc": "https://europepmc.org/article/MED/43156411",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844328",
+        "pdf": "https://europepmc.org/articles/PMC13844328?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Resilience buffers against stress-induced suicide risk but is highly heterogeneous. This study identified latent resilience profiles among young adults and examined their associations with suicidal ideation and suicide attempts."
+          },
+          {
+            "heading": "Methods",
+            "text": "This secondary analysis used public-use data from the National Longitudinal Study of Adolescent to Adult Health, a nationally representative U.S. cohort designed to examine developmental and health trajectories from adolescence into adulthood. Analyses focused on Wave IV, the fourth data-collection wave, when participants were aged 24-32 years ( N  = 5,081; mean age, 29.0 years). Resilience was measured using the self-reported Adolescent to Adult Health Resilience Instrument (AHRI). Latent class analysis (LCA) was performed to identify resilience profiles. Survey-weighted multivariable logistic regression assessed associations between profiles and past-12-month suicidal outcomes, adjusting for sociodemographic and early mental health covariates."
+          },
+          {
+            "heading": "Results",
+            "text": "LCA identified four profiles: Comprehensive Resilience (51.40%), Low Active Engagement-High Situational Control (10.80%), High Personal Competence-Low Situational Control (28.10%), and Global Vulnerability (9.70%). Compared with the Comprehensive Resilience profile, the High Personal Competence-Low Situational Control profile was associated with higher odds of both suicidal ideation (AOR = 3.41; 95% CI, 2.39-4.86; p  < 0.001) and suicide attempts (AOR = 3.67; 95% CI, 1.43-9.44; p  = 0.007). The Low Active Engagement-High Situational Control profile was associated with suicidal ideation (AOR = 2.42; 95% CI, 1.36-4.31; p  = 0.003) but no suicide attempts (AOR = 1.60; 95% CI, 0.50-5.15; p  = 0.430). The Global Vulnerability group had the highest odds of both outcomes (suicidal ideation: AOR = 5.78; 95% CI, 3.87-8.63; p  < 0.001; suicide attempts: AOR = 5.24; 95% CI, 1.77-15.53; p  = 0.003)."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The Global Vulnerability and High Personal Competence-Low Situational Control profiles were associated with higher odds of both suicidal ideation and suicide attempts, whereas the Low Active Engagement-High Situational Control profile was associated with higher odds of suicidal ideation only. These findings highlight the importance of considering configurations of resilience capacities rather than resilience levels alone. Longitudinal studies are needed to confirm these associations and establish their clinical relevance."
+          }
+        ],
+        "text": "Resilience buffers against stress-induced suicide risk but is highly heterogeneous. This study identified latent resilience profiles among young adults and examined their associations with suicidal ideation and suicide attempts.\n\nThis secondary analysis used public-use data from the National Longitudinal Study of Adolescent to Adult Health, a nationally representative U.S. cohort designed to examine developmental and health trajectories from adolescence into adulthood. Analyses focused on Wave IV, the fourth data-collection wave, when participants were aged 24-32 years ( N  = 5,081; mean age, 29.0 years). Resilience was measured using the self-reported Adolescent to Adult Health Resilience Instrument (AHRI). Latent class analysis (LCA) was performed to identify resilience profiles. Survey-weighted multivariable logistic regression assessed associations between profiles and past-12-month suicidal outcomes, adjusting for sociodemographic and early mental health covariates.\n\nLCA identified four profiles: Comprehensive Resilience (51.40%), Low Active Engagement-High Situational Control (10.80%), High Personal Competence-Low Situational Control (28.10%), and Global Vulnerability (9.70%). Compared with the Comprehensive Resilience profile, the High Personal Competence-Low Situational Control profile was associated with higher odds of both suicidal ideation (AOR = 3.41; 95% CI, 2.39-4.86; p  < 0.001) and suicide attempts (AOR = 3.67; 95% CI, 1.43-9.44; p  = 0.007). The Low Active Engagement-High Situational Control profile was associated with suicidal ideation (AOR = 2.42; 95% CI, 1.36-4.31; p  = 0.003) but no suicide attempts (AOR = 1.60; 95% CI, 0.50-5.15; p  = 0.430). The Global Vulnerability group had the highest odds of both outcomes (suicidal ideation: AOR = 5.78; 95% CI, 3.87-8.63; p  < 0.001; suicide attempts: AOR = 5.24; 95% CI, 1.77-15.53; p  = 0.003).\n\nThe Global Vulnerability and High Personal Competence-Low Situational Control profiles were associated with higher odds of both suicidal ideation and suicide attempts, whereas the Low Active Engagement-High Situational Control profile was associated with higher odds of suicidal ideation only. These findings highlight the importance of considering configurations of resilience capacities rather than resilience levels alone. Longitudinal studies are needed to confirm these associations and establish their clinical relevance."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "The Global Vulnerability and High Personal Competence-Low Situational Control profiles were associated with higher odds of both suicidal ideation and suicide attempts, whereas the Low Active Engagement-High Situational Control profile was associated with higher odds of suicidal ideation only. These findings highlight the importance of considering configurations of resilience capacities rather than resilience levels alone. Longitudinal studies are needed to confirm these associations and establish their clinical relevance.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "cohort",
+        "confidence": "heuristic"
+      },
+      "sample_size": {
+        "value": 5081,
+        "confidence": "heuristic"
+      },
+      "tags": [
+        "suicide",
+        "child_adolescent",
+        "epidemiology"
+      ],
+      "mesh_major": [
+        "Suicide, Attempted",
+        "Resilience, Psychological",
+        "Suicidal Ideation"
+      ],
+      "keywords": [
+        "Resilience",
+        "Young Adults",
+        "Suicidal Ideation",
+        "Latent Class Analysis",
+        "Perceived Control",
+        "Suicide Attempts"
+      ],
+      "relevance": {
+        "score": 6,
+        "signals": [
+          "mesh_major",
+          "tags:3",
+          "strong_design"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156517",
+      "epmc_id": "43156517",
+      "source": "MED",
+      "pmid": "43156517",
+      "pmcid": "PMC13844558",
+      "doi": "10.3389/fpubh.2026.1923141",
+      "title": "Polish version of the SOS Signs of Suicide program: effects on suicidal behaviors, beliefs, knowledge, and alcohol consumption. A pragmatic cluster randomized controlled trial.",
+      "authors": "Markiewicz M, Borucka A, Buniowska B, Diamon M, Greń J, Kowalska N, Pisarska A, Szczypiński J, Ostaszewski K.",
+      "journal": "Frontiers in public health",
+      "journal_abbrev": "Front Public Health",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Randomized Controlled Trial",
+        "Pragmatic Clinical Trial",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fpubh.2026.1923141",
+        "europepmc": "https://europepmc.org/article/MED/43156517",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844558",
+        "pdf": "https://europepmc.org/articles/PMC13844558?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Objective",
+            "text": "The aim of the study was to evaluate the effectiveness of the Polish version of the suicide prevention program Signs of Suicide SOS. In Poland, prevention efforts with unproven effectiveness predominate. There is a lack of programs and studies on their effectiveness. This study is an attempt to fill that gap."
+          },
+          {
+            "heading": "Trial design",
+            "text": "A pragmatic, parallel-group cluster-randomized controlled trial (CRT)."
+          },
+          {
+            "heading": "Methods",
+            "text": "Forty schools (20 primary and 20 secondary) across Poland were recruited and randomly allocated to either the SOS intervention group or a wait-list control group. Primary outcomes (knowledge of depression and suicidal behaviors, attitudes toward mental health crises, help-seeking, and suicidal behaviors) and the secondary outcome (alcohol consumption) were measured at the individual student level via anonymous electronic surveys at baseline and a one-month follow-up."
+          },
+          {
+            "heading": "Results",
+            "text": "Analysis included 1,540 students across 38 clusters (Intervention: n = 693 in 20 schools; Control: n = 847 in 18 schools). Linear mixed models revealed that the SOS program significantly increased students' knowledge regarding depression and suicide warning signs compared to the control group ( p < 0.001). Participants also demonstrated more proactive attitudes toward mental health crises, specifically a reduced willingness to keep a peer's suicidal ideation a secret ( p = 0.002). While the program did not significantly reduce the general risk of suicidal behavior, it reduced high-frequency suicide attempts (three or more times in 30 days), which decreased in the intervention group while rising in the control group ( p < 0.001). Furthermore, a significant cross-behavioral effect was observed: alcohol consumption and intoxication levels remained stable in the intervention group but significantly increased in the control group ( p = 0.030). Implementation data revealed that 10% of students sought professional consultations following the program, with one-third doing so for the first time. No intervention-related harms were reported."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "The SOS program is an effective, evidence-based tool for the Polish educational system. It enhances mental health literacy, reduces frequent suicide attempts, and provides a protective effect against escalating alcohol use."
+          }
+        ],
+        "text": "The aim of the study was to evaluate the effectiveness of the Polish version of the suicide prevention program Signs of Suicide SOS. In Poland, prevention efforts with unproven effectiveness predominate. There is a lack of programs and studies on their effectiveness. This study is an attempt to fill that gap.\n\nA pragmatic, parallel-group cluster-randomized controlled trial (CRT).\n\nForty schools (20 primary and 20 secondary) across Poland were recruited and randomly allocated to either the SOS intervention group or a wait-list control group. Primary outcomes (knowledge of depression and suicidal behaviors, attitudes toward mental health crises, help-seeking, and suicidal behaviors) and the secondary outcome (alcohol consumption) were measured at the individual student level via anonymous electronic surveys at baseline and a one-month follow-up.\n\nAnalysis included 1,540 students across 38 clusters (Intervention: n = 693 in 20 schools; Control: n = 847 in 18 schools). Linear mixed models revealed that the SOS program significantly increased students' knowledge regarding depression and suicide warning signs compared to the control group ( p < 0.001). Participants also demonstrated more proactive attitudes toward mental health crises, specifically a reduced willingness to keep a peer's suicidal ideation a secret ( p = 0.002). While the program did not significantly reduce the general risk of suicidal behavior, it reduced high-frequency suicide attempts (three or more times in 30 days), which decreased in the intervention group while rising in the control group ( p < 0.001). Furthermore, a significant cross-behavioral effect was observed: alcohol consumption and intoxication levels remained stable in the intervention group but significantly increased in the control group ( p = 0.030). Implementation data revealed that 10% of students sought professional consultations following the program, with one-third doing so for the first time. No intervention-related harms were reported.\n\nThe SOS program is an effective, evidence-based tool for the Polish educational system. It enhances mental health literacy, reduces frequent suicide attempts, and provides a protective effect against escalating alcohol use."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "The SOS program is an effective, evidence-based tool for the Polish educational system. It enhances mental health literacy, reduces frequent suicide attempts, and provides a protective effect against escalating alcohol use.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "rct",
+        "confidence": "pubtype"
+      },
+      "sample_size": null,
+      "tags": [
+        "depression",
+        "suicide",
+        "alcohol",
+        "child_adolescent"
+      ],
+      "mesh_major": [
+        "Health Knowledge, Attitudes, Practice",
+        "Alcohol Drinking",
+        "Students",
+        "Suicide Prevention"
+      ],
+      "keywords": [
+        "Suicide Prevention",
+        "School-based Intervention",
+        "Alcohol Use",
+        "Outcome Evaluation",
+        "Adolescent Mental Health",
+        "Cluster Randomized Controlled Trial",
+        "Signs Of Suicide (Sos)"
+      ],
+      "relevance": {
+        "score": 6,
+        "signals": [
+          "mesh_major",
+          "tags:3",
+          "strong_design"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156418",
+      "epmc_id": "43156418",
+      "source": "MED",
+      "pmid": "43156418",
+      "pmcid": "PMC13844394",
+      "doi": "10.3389/fnut.2026.1976560",
+      "title": "Big data, nutrition, and mental health: implications for artificial intelligence based interventions.",
+      "authors": "Kalu KA, Ataguba G, Oyebode O, Mekanna A, Usman JE, Eboreime E, Orji R.",
+      "journal": "Frontiers in nutrition",
+      "journal_abbrev": "Front Nutr",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "Systematic Review",
+        "systematic-review",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fnut.2026.1976560",
+        "europepmc": "https://europepmc.org/article/MED/43156418",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844394",
+        "pdf": "https://europepmc.org/articles/PMC13844394?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Nutrition is a modifiable factor associated with mental health. Big data, machine learning (ML), digital health and multimodal sensing offer opportunities to characterize these relationships, but evidence remains fragmented. This review examined nutrition-mental-health findings, analytical approaches and implications for artificial intelligence interventions."
+          },
+          {
+            "heading": "Methods",
+            "text": "Following PRISMA guidelines, we searched six databases, with searches completed on 17 February 2026. Of 42,840 records, 2,656 duplicates were removed, 40,184 records were screened, 4,285 were assessed for eligibility and 35 studies were included. Study characteristics, dietary exposures, mental-health outcomes, analytical methods and quantitative estimates were extracted and synthesized descriptively and narratively. Two researchers assessed methodological quality and risk of bias using the Mixed Methods Appraisal Tool (MMAT), version 2018; interrater agreement was Cohen's κ = 0.78. One Mendelian-randomization report received a separate domain-based appraisal."
+          },
+          {
+            "heading": "Results",
+            "text": "Depression was the most frequently studied outcome (24 studies), followed by anxiety (11) and stress (7). Healthier dietary patterns and nutrient-dense foods were generally associated with favorable mental-health outcomes, whereas ultra-processed foods, sugary foods/beverages and irregular eating patterns were more frequently associated with adverse outcomes. Associations varied by population and design. Twenty-seven studies (77.1%) reported relevant quantitative estimates. Examples included lower depression odds for the highest versus lowest tertile of a vegetable-egg-beans-milk pattern (adjusted OR 0.65, 95% CI 0.49-0.87) and no clear association per 10-point higher AHEI diet-quality score (OR 1.16, 95% CI 0.96-1.39). Estimates were not pooled because substantial heterogeneity in study designs, dietary exposures, outcome measures and effect definitions precluded a meaningful pooled effect. MMAT profiles covered six randomized and 28 non-randomized studies; frequent concerns included representativeness, incomplete outcomes and residual confounding. ML applications primarily addressed depression; differences in targets and validation procedures prevented cross-study performance ranking."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Big-data approaches broaden evidence on nutrition and mental health, but observational associations predominate. Longitudinal and multimodal studies, external validation, demographic fairness and prospective intervention testing are needed before translating predictive dietary signals into personalized mental-health support."
+          },
+          {
+            "heading": "Systematic review registration",
+            "text": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261320333, identifier CRD420261320333."
+          }
+        ],
+        "text": "Nutrition is a modifiable factor associated with mental health. Big data, machine learning (ML), digital health and multimodal sensing offer opportunities to characterize these relationships, but evidence remains fragmented. This review examined nutrition-mental-health findings, analytical approaches and implications for artificial intelligence interventions.\n\nFollowing PRISMA guidelines, we searched six databases, with searches completed on 17 February 2026. Of 42,840 records, 2,656 duplicates were removed, 40,184 records were screened, 4,285 were assessed for eligibility and 35 studies were included. Study characteristics, dietary exposures, mental-health outcomes, analytical methods and quantitative estimates were extracted and synthesized descriptively and narratively. Two researchers assessed methodological quality and risk of bias using the Mixed Methods Appraisal Tool (MMAT), version 2018; interrater agreement was Cohen's κ = 0.78. One Mendelian-randomization report received a separate domain-based appraisal.\n\nDepression was the most frequently studied outcome (24 studies), followed by anxiety (11) and stress (7). Healthier dietary patterns and nutrient-dense foods were generally associated with favorable mental-health outcomes, whereas ultra-processed foods, sugary foods/beverages and irregular eating patterns were more frequently associated with adverse outcomes. Associations varied by population and design. Twenty-seven studies (77.1%) reported relevant quantitative estimates. Examples included lower depression odds for the highest versus lowest tertile of a vegetable-egg-beans-milk pattern (adjusted OR 0.65, 95% CI 0.49-0.87) and no clear association per 10-point higher AHEI diet-quality score (OR 1.16, 95% CI 0.96-1.39). Estimates were not pooled because substantial heterogeneity in study designs, dietary exposures, outcome measures and effect definitions precluded a meaningful pooled effect. MMAT profiles covered six randomized and 28 non-randomized studies; frequent concerns included representativeness, incomplete outcomes and residual confounding. ML applications primarily addressed depression; differences in targets and validation procedures prevented cross-study performance ranking.\n\nBig-data approaches broaden evidence on nutrition and mental health, but observational associations predominate. Longitudinal and multimodal studies, external validation, demographic fairness and prospective intervention testing are needed before translating predictive dietary signals into personalized mental-health support.\n\nhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420261320333, identifier CRD420261320333."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "Big-data approaches broaden evidence on nutrition and mental health, but observational associations predominate. Longitudinal and multimodal studies, external validation, demographic fairness and prospective intervention testing are needed before translating predictive dietary signals into personalized mental-health support.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "systematic_review",
+        "confidence": "pubtype"
+      },
+      "sample_size": null,
+      "tags": [
+        "depression",
+        "anxiety",
+        "digital"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Artificial intelligence",
+        "Nutrition",
+        "Depression",
+        "Mental health",
+        "Machine Learning",
+        "Personalized Nutrition",
+        "Big Data",
+        "Nutritional Psychiatry"
+      ],
+      "relevance": {
+        "score": 4,
+        "signals": [
+          "tags:3",
+          "strong_design"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156441",
+      "epmc_id": "43156441",
+      "source": "MED",
+      "pmid": "43156441",
+      "pmcid": "PMC13844308",
+      "doi": "10.1016/j.abrep.2026.100766",
+      "title": "Gender differences in mental health variables between pornography users, non-users, and problematic users.",
+      "authors": "Pouralijan Z, Bőthe B, Farnam F.",
+      "journal": "Addictive behaviors reports",
+      "journal_abbrev": "Addict Behav Rep",
+      "pub_year": 2027,
+      "first_publication_date": "2026-11-25",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.1016/j.abrep.2026.100766",
+        "europepmc": "https://europepmc.org/article/MED/43156441",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844308",
+        "pdf": "https://europepmc.org/articles/PMC13844308?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Pornography consumption is increasing, but its psychological effects remain unclear in Asian and Islamic context. This study examined gender differences in mental health between pornography users (PUs) and non-users, and between problematic (PPUs) and non-problematic users."
+          },
+          {
+            "heading": "Methods",
+            "text": "This 2022 cross-sectional study included 450 Iranian university students, categorized as PUs or non-users based on self-reported use over the past year. PUs were further classified as PPUs or non-PPUs using the Problematic Pornography Consumption Scale cutoff point (PPCS-6). Mental health indicators-including depression, anxiety, self-esteem, and loneliness-were assessed with validated psychometric scales."
+          },
+          {
+            "heading": "Results",
+            "text": "The prevalence of pornography use was 33.6% in women and 51.7% in men, while problematic use affected 5.6% of women and 17.4% of men. PUs were younger, less religious, less educated, and reported higher internet use, masturbation, substance abuse, depression, anxiety, and loneliness. Female users also reported lower self-esteem. Problematic use in women was associated with shorter marriages, higher masturbation, lower self-esteem, and greater loneliness, whereas in men it was associated with higher internet use and depression. Regression showed that male gender, frequent masturbation, internet use, substance abuse, and loneliness were risk factors for pornography use, while religiosity, higher education, and older age were protective. Problematic use was predicted by male gender, higher masturbation frequency, and lower self-esteem."
+          },
+          {
+            "heading": "Conclusions",
+            "text": "Demographic and mental health differences were more pronounced between users and non-users than between PPUs and non-PPUs. Negative mental health associations were stronger in women, possibly due to moral incongruence. Key correlates may inform clinical practice and policymaking."
+          }
+        ],
+        "text": "Pornography consumption is increasing, but its psychological effects remain unclear in Asian and Islamic context. This study examined gender differences in mental health between pornography users (PUs) and non-users, and between problematic (PPUs) and non-problematic users.\n\nThis 2022 cross-sectional study included 450 Iranian university students, categorized as PUs or non-users based on self-reported use over the past year. PUs were further classified as PPUs or non-PPUs using the Problematic Pornography Consumption Scale cutoff point (PPCS-6). Mental health indicators-including depression, anxiety, self-esteem, and loneliness-were assessed with validated psychometric scales.\n\nThe prevalence of pornography use was 33.6% in women and 51.7% in men, while problematic use affected 5.6% of women and 17.4% of men. PUs were younger, less religious, less educated, and reported higher internet use, masturbation, substance abuse, depression, anxiety, and loneliness. Female users also reported lower self-esteem. Problematic use in women was associated with shorter marriages, higher masturbation, lower self-esteem, and greater loneliness, whereas in men it was associated with higher internet use and depression. Regression showed that male gender, frequent masturbation, internet use, substance abuse, and loneliness were risk factors for pornography use, while religiosity, higher education, and older age were protective. Problematic use was predicted by male gender, higher masturbation frequency, and lower self-esteem.\n\nDemographic and mental health differences were more pronounced between users and non-users than between PPUs and non-PPUs. Negative mental health associations were stronger in women, possibly due to moral incongruence. Key correlates may inform clinical practice and policymaking."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusions",
+        "text": "Demographic and mental health differences were more pronounced between users and non-users than between PPUs and non-PPUs. Negative mental health associations were stronger in women, possibly due to moral incongruence. Key correlates may inform clinical practice and policymaking.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "cross_sectional",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "depression",
+        "anxiety",
+        "public_mental_health",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Depression",
+        "Iran",
+        "Student",
+        "Anxiety",
+        "Loneliness",
+        "Pornography",
+        "Problematic Pornography"
+      ],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "PMC:PMC13844026",
+      "epmc_id": "PMC13844026",
+      "source": "PMC",
+      "pmid": null,
+      "pmcid": "PMC13844026",
+      "doi": null,
+      "title": "Desigualdades socioespaciales del suicidio joven: un análisis geográfico de áreas pequeñas en el norte argentino Socio-spatial inequalities in youth suicide: a geographical analysis of small areas in northern Argentina Desigualdades socioespaciais do suicídio entre jovens: uma análise geográfica de pequenas áreas no norte da Argentina",
+      "authors": "Leveau C.",
+      "journal": "Cadernos de saude publica",
+      "journal_abbrev": "Cad Saude Publica",
+      "pub_year": null,
+      "first_publication_date": "2026-12-09",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "spa",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": null,
+        "europepmc": "https://europepmc.org/article/PMC/PMC13844026",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844026",
+        "pdf": "https://europepmc.org/articles/PMC13844026?pdf=render"
+      },
+      "abstract": null,
+      "summary": null,
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "suicide",
+        "child_adolescent",
+        "peru_latam",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Mortality",
+        "Spatial analysis",
+        "Socioeconomic Factors",
+        "Social Isolation",
+        "Spatial Regression",
+        "Mortalidad",
+        "Mortalidade",
+        "Factores Socioeconómicos",
+        "Aislamiento Social",
+        "Análisis Espacial",
+        "Regresión Espacial",
+        "Análise Espacial",
+        "Isolamento Social",
+        "Fatores Socioeconômicos",
+        "Regressão Espacial"
+      ],
+      "relevance": {
+        "score": 3,
+        "signals": [
+          "tags:3"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "MED:43156439",
+      "epmc_id": "43156439",
+      "source": "MED",
+      "pmid": "43156439",
+      "pmcid": "PMC13844312",
+      "doi": "10.3389/fimmu.2026.1873370",
+      "title": "Mast cell score associates with wide-spread mast cell symptoms and comorbidities in patients with hEDS and HSD.",
+      "authors": "Wilson FC, Zangerle DJ, Rozen LE, Fliess JJ, Darakjian AA, Sacco KA, Hamilton C, Strandes MW, Puls AM, Hartmoyer CJ, Witola Reyes SN, Menton SM, Dudenkov DV, Gonzalez-Estrada A, Solomon SC, Stephens I, Wang BWE, Atwal PS, Shufelt CL, Botella RM, Zeman AM, Knight DRT, Gajarawala SN, Bruno KA, Fairweather D.",
+      "journal": "Frontiers in immunology",
+      "journal_abbrev": "Front Immunol",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fimmu.2026.1873370",
+        "europepmc": "https://europepmc.org/article/MED/43156439",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844312",
+        "pdf": "https://europepmc.org/articles/PMC13844312?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Wide-spread mast cell (MC)-associated symptoms and MC activation syndrome (MCAS) are often reported in patients with hypermobile Ehlers-Danlos syndrome (hEDS) and hypermobility spectrum disorders (HSD). The goal of this study was to develop a novel MC score based on 11 self-reported MC-related conditions with clinical and research utility to better understand MC symptoms in hEDS and HSD patients."
+          },
+          {
+            "heading": "Methods",
+            "text": "From November 1, 2019, to June 13, 2025, patients ( n  = 2,141) filled out an Intake Questionnaire at the Mayo Clinic Florida EDS Clinic that included 11 self-reported questions related to categories of MC-related conditions for a MC score ranging from 0/11 to 11/11. Based on the MC score distribution in hEDS and HSD patients, a MC score of 0-1 was considered a low MC score and ≥5 was considered a high MC score. Self-reported symptoms/comorbidities ( n  = 135) were compared between patients with high vs. low MC scores."
+          },
+          {
+            "heading": "Results",
+            "text": "From the 2,141 hEDS/HSD patients, 535 (25.0%) had a MC score ≥5 (Hi MC). MCAS-specific symptoms such as nasal congestion and nausea were reported more often in hEDS/HSD patients with a high vs. low MC score ( p  < 0.0001). Random clinical blood tryptase and urinary MC markers were not elevated in patients with high MC scores ( n  = 50/group). High MC scores were associated with reduced urinary creatinine levels suggesting that the metabolite used to normalize data may be affected by the MC score. In contrast, random blood IgE, tryptase and major basic protein (MBP) by ELISA were increased in patients with high MC scores (e.g., IgE hEDS p  = 0.0004, HSD p  = 0.003). Of note, the percentage of patients reporting abuse or post-traumatic stress disorder was nearly doubled in patients with high vs. low MC scores (PTSD: hEDS p  < 0.0001; HSD p  < 0.0001). Overall, 109/135 (80.7%) in hEDS and 129/135 (95.6%) in HSD self-reported more symptoms/comorbidities if they had a high MC score."
+          },
+          {
+            "heading": "Conclusions",
+            "text": "We found that hEDS/HSD patients with high MC scores self-reported more widespread symptoms/comorbidities and higher MC-related blood markers than patients with low MC scores indicating the utility of this tool to evaluate the level of widespread MC-related symptom burden in hEDS, HSD and other patients."
+          }
+        ],
+        "text": "Wide-spread mast cell (MC)-associated symptoms and MC activation syndrome (MCAS) are often reported in patients with hypermobile Ehlers-Danlos syndrome (hEDS) and hypermobility spectrum disorders (HSD). The goal of this study was to develop a novel MC score based on 11 self-reported MC-related conditions with clinical and research utility to better understand MC symptoms in hEDS and HSD patients.\n\nFrom November 1, 2019, to June 13, 2025, patients ( n  = 2,141) filled out an Intake Questionnaire at the Mayo Clinic Florida EDS Clinic that included 11 self-reported questions related to categories of MC-related conditions for a MC score ranging from 0/11 to 11/11. Based on the MC score distribution in hEDS and HSD patients, a MC score of 0-1 was considered a low MC score and ≥5 was considered a high MC score. Self-reported symptoms/comorbidities ( n  = 135) were compared between patients with high vs. low MC scores.\n\nFrom the 2,141 hEDS/HSD patients, 535 (25.0%) had a MC score ≥5 (Hi MC). MCAS-specific symptoms such as nasal congestion and nausea were reported more often in hEDS/HSD patients with a high vs. low MC score ( p  < 0.0001). Random clinical blood tryptase and urinary MC markers were not elevated in patients with high MC scores ( n  = 50/group). High MC scores were associated with reduced urinary creatinine levels suggesting that the metabolite used to normalize data may be affected by the MC score. In contrast, random blood IgE, tryptase and major basic protein (MBP) by ELISA were increased in patients with high MC scores (e.g., IgE hEDS p  = 0.0004, HSD p  = 0.003). Of note, the percentage of patients reporting abuse or post-traumatic stress disorder was nearly doubled in patients with high vs. low MC scores (PTSD: hEDS p  < 0.0001; HSD p  < 0.0001). Overall, 109/135 (80.7%) in hEDS and 129/135 (95.6%) in HSD self-reported more symptoms/comorbidities if they had a high MC score.\n\nWe found that hEDS/HSD patients with high MC scores self-reported more widespread symptoms/comorbidities and higher MC-related blood markers than patients with low MC scores indicating the utility of this tool to evaluate the level of widespread MC-related symptom burden in hEDS, HSD and other patients."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusions",
+        "text": "We found that hEDS/HSD patients with high MC scores self-reported more widespread symptoms/comorbidities and higher MC-related blood markers than patients with low MC scores indicating the utility of this tool to evaluate the level of widespread MC-related symptom burden in hEDS, HSD and other patients.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": {
+        "value": 2141,
+        "confidence": "heuristic"
+      },
+      "tags": [
+        "ptsd",
+        "child_adolescent"
+      ],
+      "mesh_major": [
+        "Mast Cells",
+        "Joint Instability",
+        "Ehlers-Danlos Syndrome"
+      ],
+      "keywords": [
+        "Mast cells",
+        "Abuse",
+        "Adverse Childhood Experiences",
+        "Mast Cell Activation Syndrome",
+        "Hypermobile Ehlers-danlos Syndrome",
+        "Mast Cell Activation Disorders",
+        "Hypermobility Spectrum Disorders"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43154523",
+      "epmc_id": "43154523",
+      "source": "MED",
+      "pmid": "43154523",
+      "pmcid": "PMC13845240",
+      "doi": "10.3346/jkms.2026.41.e305",
+      "title": "Four Decades of Medical Research in the Journal of Korean Medical Science: A Bibliometric Network Analysis (1986-2025).",
+      "authors": "Kim H, Kim M, Jo JK.",
+      "journal": "Journal of Korean medical science",
+      "journal_abbrev": "J Korean Med Sci",
+      "pub_year": 2026,
+      "first_publication_date": "2026-12-07",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by-nc",
+        "license_label": "CC BY-NC",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3346/jkms.2026.41.e305",
+        "europepmc": "https://europepmc.org/article/MED/43154523",
+        "fulltext_html": "https://europepmc.org/articles/PMC13845240",
+        "pdf": "https://europepmc.org/articles/PMC13845240?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "The Journal of Korean Medical Science (JKMS), the flagship journal of the Korean Academy of Medical Sciences, has served as a definitive archive reflecting the modernization and global integration of Korea's medical research over the past 40 years. Bibliometric approaches provide a data-driven framework for examining the structural organization and thematic transformation of knowledge at the journal level. This study aimed to map the intellectual structure of the JKMS over 40 years to identify past research hotspots and future frontiers."
+          },
+          {
+            "heading": "Methods",
+            "text": "We conducted a longitudinal bibliometric analysis of 8,263 articles published in the JKMS between 1986 and 2025. Medical Subject Headings-based keyword co-occurrence networks were constructed for eight consecutive 5-year periods. Network characteristics and community detection algorithms were used to identify dominant research clusters, quantify thematic diversification, and track structural transitions over time."
+          },
+          {
+            "heading": "Results",
+            "text": "Research paradigms demonstrated a stepwise evolution over the last four decades. Initial publications (1986-1990) were dominated by descriptive clinical research with sparse thematic integration. From the 1990s onward, epidemiology, laboratory medicine, and molecular-level oncology have emerged as independent yet interconnected pillars. Since the mid-2000s, the network has undergone significant maturation, integrating translational medicine with the population, healthcare systems, and mental health. The post-2016 period was characterized by a rapid structural reconfiguration in response to the coronavirus disease 2019 pandemic, with infectious disease and public health emergency research becoming central. Recent networks have highlighted a shift toward data-intensive scholarship, in which advanced statistical methodologies and national health databases function as key structural connectors."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "This study presents a comprehensive journal-level mapping of the 40-year thematic evolution of the JKMS. Moving beyond frequency-based analyses, the network-based approach enables the identification of both established research cores and latent thematic gaps with potential for future development. By delineating the intellectual trajectory of JKMS, this study offers a strategic roadmap for its future editorial evolution, ensuring its continued leadership within the increasingly data-driven and interconnected global medical landscape."
+          }
+        ],
+        "text": "The Journal of Korean Medical Science (JKMS), the flagship journal of the Korean Academy of Medical Sciences, has served as a definitive archive reflecting the modernization and global integration of Korea's medical research over the past 40 years. Bibliometric approaches provide a data-driven framework for examining the structural organization and thematic transformation of knowledge at the journal level. This study aimed to map the intellectual structure of the JKMS over 40 years to identify past research hotspots and future frontiers.\n\nWe conducted a longitudinal bibliometric analysis of 8,263 articles published in the JKMS between 1986 and 2025. Medical Subject Headings-based keyword co-occurrence networks were constructed for eight consecutive 5-year periods. Network characteristics and community detection algorithms were used to identify dominant research clusters, quantify thematic diversification, and track structural transitions over time.\n\nResearch paradigms demonstrated a stepwise evolution over the last four decades. Initial publications (1986-1990) were dominated by descriptive clinical research with sparse thematic integration. From the 1990s onward, epidemiology, laboratory medicine, and molecular-level oncology have emerged as independent yet interconnected pillars. Since the mid-2000s, the network has undergone significant maturation, integrating translational medicine with the population, healthcare systems, and mental health. The post-2016 period was characterized by a rapid structural reconfiguration in response to the coronavirus disease 2019 pandemic, with infectious disease and public health emergency research becoming central. Recent networks have highlighted a shift toward data-intensive scholarship, in which advanced statistical methodologies and national health databases function as key structural connectors.\n\nThis study presents a comprehensive journal-level mapping of the 40-year thematic evolution of the JKMS. Moving beyond frequency-based analyses, the network-based approach enables the identification of both established research cores and latent thematic gaps with potential for future development. By delineating the intellectual trajectory of JKMS, this study offers a strategic roadmap for its future editorial evolution, ensuring its continued leadership within the increasingly data-driven and interconnected global medical landscape."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "This study presents a comprehensive journal-level mapping of the 40-year thematic evolution of the JKMS. Moving beyond frequency-based analyses, the network-based approach enables the identification of both established research cores and latent thematic gaps with potential for future development. By delineating the intellectual trajectory of JKMS, this study offers a strategic roadmap for its future editorial evolution, ensuring its continued leadership within the increasingly data-driven and interconnected global medical landscape.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "symptom_networks",
+        "public_mental_health"
+      ],
+      "mesh_major": [
+        "Biomedical Research",
+        "Bibliometrics",
+        "Periodicals as Topic"
+      ],
+      "keywords": [
+        "Cluster analysis",
+        "data mining",
+        "bibliometrics",
+        "Biomedical Research",
+        "Medical Subject Headings",
+        "Journal Of Korean Medical Science"
+      ],
+      "relevance": {
+        "score": 2,
+        "signals": [
+          "tags:2"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156538",
+      "epmc_id": "43156538",
+      "source": "MED",
+      "pmid": "43156538",
+      "pmcid": "PMC13844369",
+      "doi": "10.3389/fmed.2026.1964494",
+      "title": "Seizures and epilepsy in systemic lupus erythematosus: a systematic review and meta-analysis of prevalence and risk factors.",
+      "authors": "Alkhotani AM, Bashal FB.",
+      "journal": "Frontiers in medicine",
+      "journal_abbrev": "Front Med (Lausanne)",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "Systematic Review",
+        "systematic-review",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fmed.2026.1964494",
+        "europepmc": "https://europepmc.org/article/MED/43156538",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844369",
+        "pdf": "https://europepmc.org/articles/PMC13844369?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Introduction",
+            "text": "This study aims to systematically review and synthesize evidence on the prevalence of, and risk factors for, epilepsy and seizures in patients with systemic lupus erythematosus (SLE) and to estimate the pooled prevalence using a random-effects meta-analysis."
+          },
+          {
+            "heading": "Methods",
+            "text": "PubMed/MEDLINE, Scopus, Web of Science, and the Cochrane Library were systematically searched in April 2026. Observational studies reporting the prevalence, incidence, or risk factors for epilepsy or seizures in patients with SLE were included. Methodological quality was appraised using the Joanna Briggs Institute critical appraisal tools. Data on study characteristics, prevalence estimates, and risk-factor effect measures [odds ratios (ORs), hazard ratios (HRs), and prevalence ratios (PRs)s) were extracted. Pooled prevalence was estimated using a random-effects model with the Freeman-Tukey double-arcsine transformation. The pooled prevalence analysis was restricted to primary studies reporting point or lifetime prevalence proportions."
+          },
+          {
+            "heading": "Results",
+            "text": "Nine primary observational studies and one scoping review used for narrative context only, involving 42,369 patients with SLE, were included. Five primary studies reporting point or lifetime prevalence were included in the pooled prevalence analysis. Because seizures and epilepsy are distinct outcomes, prevalence was pooled separately for each rather than as a single combined estimate: the pooled prevalence was 6.8% [95% confidence interval (CI): 2.7%-12.5%; I ^2 = 92.5%] for epilepsy and 9.5% (95% CI: 4.0%-17.1%; I ^2 = 95.2%) for any seizures. No single combined prevalence estimate was calculated. The cumulative incidence of new-onset seizures was 4.6% (95% CI: 2.2%-7.9%) across three cohorts; in one database cohort, the epilepsy incidence rate was 9.1 per 10,000 person-years. Factors most frequently reported in association with seizures and epilepsy included younger age (≤20 years; HR = 8.05, 95% CI: 4.30-15.0), antiphospholipid antibody positivity (OR range: 2.87-3.50; individual-study confidence intervals frequently included the null), prior cerebrovascular accident (OR = 3.30, 95% CI: 1.60-6.80), psychosis (PR ≈ 3.0), and high disease activity."
+          },
+          {
+            "heading": "Discussion",
+            "text": "Epilepsy affected approximately 6.8% and any seizures affected approximately 9.5% of patients with SLE. Several factors were associated with their occurrence, including younger age, disease activity, antiphospholipid antibody positivity, and coexisting neuropsychiatric or vascular disease. Given the very high heterogeneity, these estimates should be interpreted with considerable caution and regarded as approximate."
+          },
+          {
+            "heading": "Systematic review registration",
+            "text": "https://www.crd.york.ac.uk/PROSPERO/view/CRD420261332011, PROSPERO, registration number CRD420261332011."
+          }
+        ],
+        "text": "This study aims to systematically review and synthesize evidence on the prevalence of, and risk factors for, epilepsy and seizures in patients with systemic lupus erythematosus (SLE) and to estimate the pooled prevalence using a random-effects meta-analysis.\n\nPubMed/MEDLINE, Scopus, Web of Science, and the Cochrane Library were systematically searched in April 2026. Observational studies reporting the prevalence, incidence, or risk factors for epilepsy or seizures in patients with SLE were included. Methodological quality was appraised using the Joanna Briggs Institute critical appraisal tools. Data on study characteristics, prevalence estimates, and risk-factor effect measures [odds ratios (ORs), hazard ratios (HRs), and prevalence ratios (PRs)s) were extracted. Pooled prevalence was estimated using a random-effects model with the Freeman-Tukey double-arcsine transformation. The pooled prevalence analysis was restricted to primary studies reporting point or lifetime prevalence proportions.\n\nNine primary observational studies and one scoping review used for narrative context only, involving 42,369 patients with SLE, were included. Five primary studies reporting point or lifetime prevalence were included in the pooled prevalence analysis. Because seizures and epilepsy are distinct outcomes, prevalence was pooled separately for each rather than as a single combined estimate: the pooled prevalence was 6.8% [95% confidence interval (CI): 2.7%-12.5%; I ^2 = 92.5%] for epilepsy and 9.5% (95% CI: 4.0%-17.1%; I ^2 = 95.2%) for any seizures. No single combined prevalence estimate was calculated. The cumulative incidence of new-onset seizures was 4.6% (95% CI: 2.2%-7.9%) across three cohorts; in one database cohort, the epilepsy incidence rate was 9.1 per 10,000 person-years. Factors most frequently reported in association with seizures and epilepsy included younger age (≤20 years; HR = 8.05, 95% CI: 4.30-15.0), antiphospholipid antibody positivity (OR range: 2.87-3.50; individual-study confidence intervals frequently included the null), prior cerebrovascular accident (OR = 3.30, 95% CI: 1.60-6.80), psychosis (PR ≈ 3.0), and high disease activity.\n\nEpilepsy affected approximately 6.8% and any seizures affected approximately 9.5% of patients with SLE. Several factors were associated with their occurrence, including younger age, disease activity, antiphospholipid antibody positivity, and coexisting neuropsychiatric or vascular disease. Given the very high heterogeneity, these estimates should be interpreted with considerable caution and regarded as approximate.\n\nhttps://www.crd.york.ac.uk/PROSPERO/view/CRD420261332011, PROSPERO, registration number CRD420261332011."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Discussion",
+        "text": "Epilepsy affected approximately 6.8% and any seizures affected approximately 9.5% of patients with SLE. Several factors were associated with their occurrence, including younger age, disease activity, antiphospholipid antibody positivity, and coexisting neuropsychiatric or vascular disease. Given the very high heterogeneity, these estimates should be interpreted with considerable caution and regarded as approximate.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "systematic_review",
+        "confidence": "pubtype"
+      },
+      "sample_size": null,
+      "tags": [
+        "psychosis",
+        "public_mental_health",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Epilepsy",
+        "Prevalence",
+        "Meta-analysis",
+        "Seizures",
+        "Systematic review",
+        "systemic lupus erythematosus",
+        "risk factors",
+        "Neuropsychiatric Sle"
+      ],
+      "relevance": {
+        "score": -2,
+        "signals": [
+          "tags:1",
+          "strong_design",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156620",
+      "epmc_id": "43156620",
+      "source": "MED",
+      "pmid": "43156620",
+      "pmcid": "PMC13844717",
+      "doi": "10.3389/fpsyg.2026.1964482",
+      "title": "Research on the correlation of artificial intelligence painting tools with adolescents' art learning motivation and creative effect.",
+      "authors": "Wang T.",
+      "journal": "Frontiers in psychology",
+      "journal_abbrev": "Front Psychol",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fpsyg.2026.1964482",
+        "europepmc": "https://europepmc.org/article/MED/43156620",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844717",
+        "pdf": "https://europepmc.org/articles/PMC13844717?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Digital aesthetic education and mental health of children and adolescents are important research topics in the field of public health. The popularity of artificial intelligence painting tools has reshaped the form of art education, but its relationship with adolescents' art learning motivation, creative self-efficacy and mental health literacy has not yet reached an empirical conclusion."
+          },
+          {
+            "heading": "Methods",
+            "text": "This retrospective cohort study included 342 adolescents assigned to an observation group (AI painting tools, n  = 174) and a control group (traditional art tools, n  = 168) by prior painting tool use. The Motivated Strategies for Learning Questionnaire (MSLQ), Creative Self-efficacy Scale (ASES), and Mental Health Scale for Chinese Adolescents (MHS-CA) were used for assessment. Propensity scores were estimated via multivariable logistic regression, and stabilized inverse probability weighting (IPTW) balanced baseline demographic, art background and learning frequency covariates; standardized mean differences (SMD) before and after weighting were reported. Restricted cubic spline (RCS) regression explored the nonlinear dose-response relationship between weekly AI painting duration and outcomes. Three knots at the 10th, 50th and 90th percentiles were chosen based on the Akaike Information Criterion (AIC), with nonlinear p values and 95% CIs of inflection points reported. Multivariate hierarchical covariance analysis, Pearson correlation and Bootstrap mediation models were applied for further analyses. Between-group comparisons were performed on stabilized IPTW-weighted data. Weighted means and robust Huber-White standard errors were calculated. Categorical and continuous variables were compared using the χ ^2 test and weighted t -test, respectively."
+          },
+          {
+            "heading": "Results",
+            "text": "After IPTW weighting, the scores of total motivation, intrinsic motivation and creative self-efficacy in the observation group were higher than those in the control group, and the differences between the two groups were statistically significant ( t  = 6.19, 5.91 and 6.47, all p  < 0.001, Cohen's d was 0.67, 0.64 and 0.70, respectively). Retrospective observation data show that the weekly use time of intelligent painting tools is positively correlated with adolescents' creative self-efficacy in fine arts ( β  = 0.462, p  < 0.001). The bias-corrected Bootstrap 95% confidence interval shows that there is a significant indirect effect between artistic psychological resilience and aesthetic concentration, and the indirect effect accounts for 41.36% of the total effect. According to the observation data, tool use is related to the lower probability of adolescents' high art learning burnout (defined by the upper quartile) (OR = 0.429, 95% CI: 0.287-0.642, p  < 0.01)."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "This retrospective study shows that the use of artificial intelligence painting tools is positively related to adolescents' art learning motivation and creative self-efficacy, and is related to a low probability of art learning burnout. The above correlation results need to be further verified by prospective cohort study or randomized controlled trial. This study provides a preliminary empirical reference for adolescent digital health aesthetic education, mental health and public health intervention."
+          }
+        ],
+        "text": "Digital aesthetic education and mental health of children and adolescents are important research topics in the field of public health. The popularity of artificial intelligence painting tools has reshaped the form of art education, but its relationship with adolescents' art learning motivation, creative self-efficacy and mental health literacy has not yet reached an empirical conclusion.\n\nThis retrospective cohort study included 342 adolescents assigned to an observation group (AI painting tools, n  = 174) and a control group (traditional art tools, n  = 168) by prior painting tool use. The Motivated Strategies for Learning Questionnaire (MSLQ), Creative Self-efficacy Scale (ASES), and Mental Health Scale for Chinese Adolescents (MHS-CA) were used for assessment. Propensity scores were estimated via multivariable logistic regression, and stabilized inverse probability weighting (IPTW) balanced baseline demographic, art background and learning frequency covariates; standardized mean differences (SMD) before and after weighting were reported. Restricted cubic spline (RCS) regression explored the nonlinear dose-response relationship between weekly AI painting duration and outcomes. Three knots at the 10th, 50th and 90th percentiles were chosen based on the Akaike Information Criterion (AIC), with nonlinear p values and 95% CIs of inflection points reported. Multivariate hierarchical covariance analysis, Pearson correlation and Bootstrap mediation models were applied for further analyses. Between-group comparisons were performed on stabilized IPTW-weighted data. Weighted means and robust Huber-White standard errors were calculated. Categorical and continuous variables were compared using the χ ^2 test and weighted t -test, respectively.\n\nAfter IPTW weighting, the scores of total motivation, intrinsic motivation and creative self-efficacy in the observation group were higher than those in the control group, and the differences between the two groups were statistically significant ( t  = 6.19, 5.91 and 6.47, all p  < 0.001, Cohen's d was 0.67, 0.64 and 0.70, respectively). Retrospective observation data show that the weekly use time of intelligent painting tools is positively correlated with adolescents' creative self-efficacy in fine arts ( β  = 0.462, p  < 0.001). The bias-corrected Bootstrap 95% confidence interval shows that there is a significant indirect effect between artistic psychological resilience and aesthetic concentration, and the indirect effect accounts for 41.36% of the total effect. According to the observation data, tool use is related to the lower probability of adolescents' high art learning burnout (defined by the upper quartile) (OR = 0.429, 95% CI: 0.287-0.642, p  < 0.01).\n\nThis retrospective study shows that the use of artificial intelligence painting tools is positively related to adolescents' art learning motivation and creative self-efficacy, and is related to a low probability of art learning burnout. The above correlation results need to be further verified by prospective cohort study or randomized controlled trial. This study provides a preliminary empirical reference for adolescent digital health aesthetic education, mental health and public health intervention."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "This retrospective study shows that the use of artificial intelligence painting tools is positively related to adolescents' art learning motivation and creative self-efficacy, and is related to a low probability of art learning burnout. The above correlation results need to be further verified by prospective cohort study or randomized controlled trial. This study provides a preliminary empirical reference for adolescent digital health aesthetic education, mental health and public health intervention.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "rct",
+        "confidence": "heuristic"
+      },
+      "sample_size": {
+        "value": 174,
+        "confidence": "heuristic"
+      },
+      "tags": [
+        "child_adolescent",
+        "public_mental_health",
+        "digital",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Adolescents",
+        "Public Health",
+        "Children’s Mental Health",
+        "Art Learning Motivation",
+        "Artificial Intelligence Painting Tools",
+        "Creative Effect"
+      ],
+      "relevance": {
+        "score": -2,
+        "signals": [
+          "tags:1",
+          "strong_design",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156527",
+      "epmc_id": "43156527",
+      "source": "MED",
+      "pmid": "43156527",
+      "pmcid": "PMC13844619",
+      "doi": "10.3389/fdgth.2026.1953356",
+      "title": "Speech-based MCI screening and photo-driven reminiscence dialogue modules toward an integrated community cognitive health platform.",
+      "authors": "Kang BO, Lee B, Song HJ, Park YJ.",
+      "journal": "Frontiers in digital health",
+      "journal_abbrev": "Front Digit Health",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fdgth.2026.1953356",
+        "europepmc": "https://europepmc.org/article/MED/43156527",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844619",
+        "pdf": "https://europepmc.org/articles/PMC13844619?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Introduction",
+            "text": "The growing prevalence of Alzheimer disease and mild cognitive impairment (MCI) amid global aging calls for cognitive health care that is both accessible and emotionally engaging: conventional screening tools require trained professionals in clinical settings and may be susceptible to the \"white coat effect,\" while existing digital cognitive training programs often fail to sustain engagement among older adults."
+          },
+          {
+            "heading": "Methods",
+            "text": "This study developed and separately evaluated two complementary modules for community-based cognitive health support-a lightweight speech-based MCI screening module and a Korean-language vision-language model (VLM)-based photo-driven reminiscence dialogue module. The MCI screening module employs a KoBERT-based text classifier operating on automatic speech recognition transcriptions of structured conversational dialogue, with domain adversarial training applied for cross-paradigm robustness across four task types. Two Korean elderly speech corpora were constructed (KorMCI-MP and KorMCI-CD), with a curated subset deposited in DementiaBank as the Korean Kang Corpus, the first large-scale Korean MCI speech dataset accessible to the international research community. The reminiscence training module fine-tunes KoLLaVA-v1.5-Synatra-7b on a visual instruction following dataset derived from approximately 30,000 era-specific historical Korean photographs, using psychiatrist-informed prompts covering eight memory focus categories; an animated digital human avatar delivers questions via text-to-speech."
+          },
+          {
+            "heading": "Results",
+            "text": "In laboratory evaluation, accuracy was 87.5% on the combined four-paradigm KorMCI-MP/CD corpus. On the single-paradigm KorMCI-CD corpus, accuracy was 94.4% with manual transcriptions and 91.7% with ASR-generated transcriptions. Community-based field validation with 90 participants at local dementia care centers and senior welfare facilities achieved 85.6% accuracy, 72.0% sensitivity, and 90.8% specificity relative to screening-defined K-MMSE/CDR labels. The fine-tuned VLM generated structured multi-turn reminiscence dialogues spanning eight memory focus categories, in marked contrast to the generic scene descriptions of the pretrained baseline, with the prompt framework and representative question sets reviewed by a consulting psychiatrist. In a structured usability evaluation with 20 community-dwelling older adults, all completed the training tasks without dropout, and emotional satisfaction was the highest-rated of six usability domains (3.67/5)."
+          },
+          {
+            "heading": "Discussion",
+            "text": "Together with the controlled-access Korean Kang Corpus, these findings support the technical feasibility and preliminary acceptability of two complementary modules for community-based cognitive health support. Their closed-loop integration and clinical effectiveness remain to be evaluated prospectively."
+          }
+        ],
+        "text": "The growing prevalence of Alzheimer disease and mild cognitive impairment (MCI) amid global aging calls for cognitive health care that is both accessible and emotionally engaging: conventional screening tools require trained professionals in clinical settings and may be susceptible to the \"white coat effect,\" while existing digital cognitive training programs often fail to sustain engagement among older adults.\n\nThis study developed and separately evaluated two complementary modules for community-based cognitive health support-a lightweight speech-based MCI screening module and a Korean-language vision-language model (VLM)-based photo-driven reminiscence dialogue module. The MCI screening module employs a KoBERT-based text classifier operating on automatic speech recognition transcriptions of structured conversational dialogue, with domain adversarial training applied for cross-paradigm robustness across four task types. Two Korean elderly speech corpora were constructed (KorMCI-MP and KorMCI-CD), with a curated subset deposited in DementiaBank as the Korean Kang Corpus, the first large-scale Korean MCI speech dataset accessible to the international research community. The reminiscence training module fine-tunes KoLLaVA-v1.5-Synatra-7b on a visual instruction following dataset derived from approximately 30,000 era-specific historical Korean photographs, using psychiatrist-informed prompts covering eight memory focus categories; an animated digital human avatar delivers questions via text-to-speech.\n\nIn laboratory evaluation, accuracy was 87.5% on the combined four-paradigm KorMCI-MP/CD corpus. On the single-paradigm KorMCI-CD corpus, accuracy was 94.4% with manual transcriptions and 91.7% with ASR-generated transcriptions. Community-based field validation with 90 participants at local dementia care centers and senior welfare facilities achieved 85.6% accuracy, 72.0% sensitivity, and 90.8% specificity relative to screening-defined K-MMSE/CDR labels. The fine-tuned VLM generated structured multi-turn reminiscence dialogues spanning eight memory focus categories, in marked contrast to the generic scene descriptions of the pretrained baseline, with the prompt framework and representative question sets reviewed by a consulting psychiatrist. In a structured usability evaluation with 20 community-dwelling older adults, all completed the training tasks without dropout, and emotional satisfaction was the highest-rated of six usability domains (3.67/5).\n\nTogether with the controlled-access Korean Kang Corpus, these findings support the technical feasibility and preliminary acceptability of two complementary modules for community-based cognitive health support. Their closed-loop integration and clinical effectiveness remain to be evaluated prospectively."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Discussion",
+        "text": "Together with the controlled-access Korean Kang Corpus, these findings support the technical feasibility and preliminary acceptability of two complementary modules for community-based cognitive health support. Their closed-loop integration and clinical effectiveness remain to be evaluated prospectively.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "older_adults",
+        "public_mental_health",
+        "digital",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Alzheimer disease",
+        "Mild Cognitive Impairment",
+        "Reminiscence Therapy",
+        "Automatic Speech Recognition",
+        "Digital Health",
+        "Domain Adversarial Training",
+        "Conversational Artificial Intelligence",
+        "Vision-language Model"
+      ],
+      "relevance": {
+        "score": -3,
+        "signals": [
+          "tags:1",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc"
+      ]
+    },
+    {
+      "key": "MED:43156413",
+      "epmc_id": "43156413",
+      "source": "MED",
+      "pmid": "43156413",
+      "pmcid": "PMC13844343",
+      "doi": "10.3389/fneur.2026.2001023",
+      "title": "Neurological vs. non-neurological onset in patients with Wilson disease-associated liver failure: a single-center retrospective study.",
+      "authors": "Ni Y, Zhang R, Xia J, Gao T, Shao J, Song J, Zhang J, Shi Y, Sha C, Sun X, Yu X.",
+      "journal": "Frontiers in neurology",
+      "journal_abbrev": "Front Neurol",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fneur.2026.2001023",
+        "europepmc": "https://europepmc.org/article/MED/43156413",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844343",
+        "pdf": "https://europepmc.org/articles/PMC13844343?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "Neurological manifestations may coexist with hepatic disease in Wilson disease, but neurological vs. non-neurological onset patterns in Wilson disease-associated liver failure are poorly characterized. We compared these onset groups, described psychiatric onset as a distinct subgroup, and explored clinical and laboratory differences according to strict neurological onset."
+          },
+          {
+            "heading": "Methods",
+            "text": "This single-center retrospective chart-based study included 162 unique patients with documented Wilson disease-associated liver failure hospitalized at a neurologically focused referral center in China during 2018-2023. The non-consecutive sample was assembled from two institutional datasets. Strict neurological onset, based on a structured historical onset code supported by initial-symptom narratives, was the primary phenotype. Strict neurological-onset and non-neurological-onset groups were compared with Mann-Whitney U and two-sided Fisher exact tests. Benjamini-Hochberg correction covered 18 exploratory laboratory comparisons, and sensitivity analyses assessed phenotype uncertainty."
+          },
+          {
+            "heading": "Results",
+            "text": "Strict neurological onset was recorded in 84/162 patients (51.9%; 95% confidence interval [CI], 44.2%-59.4%), leaving 78/162 (48.1%) in the non-neurological-onset group. Psychiatric onset was recorded in 8/162 (4.9%; 95% CI, 2.5%-9.4%), and either neurological or psychiatric onset in 92/162 (56.8%; 95% CI, 49.1%-64.2%). A narrative screen identified an explicit neurological or psychiatric symptom in 98/162 records (60.5%). Within the strict neurological-onset group, speech abnormality (64/84, 76.2%), tremor (59/84, 70.2%), limb motor abnormality (46/84, 54.8%), and drooling or swallowing difficulty (27/84, 32.1%) were most frequently recorded. The strict neurological-onset proportion ranged from 51.9% to 54.3% across sensitivity analyses. Available age, sex, chart-documented infection, and recorded vital status showed no clear between-group differences. None of 18 exploratory laboratory comparisons met the false-discovery-rate threshold of q < 0.05."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Neurological onset and related symptom domains were frequently recorded in this clinical sample. Because the cohort was non-consecutive and lacked standardized neurological, psychiatric, imaging, and laboratory timepoints, these proportions do not estimate population prevalence and the laboratory analyses do not establish correlates. Consecutive prospective studies with standardized assessments are needed."
+          }
+        ],
+        "text": "Neurological manifestations may coexist with hepatic disease in Wilson disease, but neurological vs. non-neurological onset patterns in Wilson disease-associated liver failure are poorly characterized. We compared these onset groups, described psychiatric onset as a distinct subgroup, and explored clinical and laboratory differences according to strict neurological onset.\n\nThis single-center retrospective chart-based study included 162 unique patients with documented Wilson disease-associated liver failure hospitalized at a neurologically focused referral center in China during 2018-2023. The non-consecutive sample was assembled from two institutional datasets. Strict neurological onset, based on a structured historical onset code supported by initial-symptom narratives, was the primary phenotype. Strict neurological-onset and non-neurological-onset groups were compared with Mann-Whitney U and two-sided Fisher exact tests. Benjamini-Hochberg correction covered 18 exploratory laboratory comparisons, and sensitivity analyses assessed phenotype uncertainty.\n\nStrict neurological onset was recorded in 84/162 patients (51.9%; 95% confidence interval [CI], 44.2%-59.4%), leaving 78/162 (48.1%) in the non-neurological-onset group. Psychiatric onset was recorded in 8/162 (4.9%; 95% CI, 2.5%-9.4%), and either neurological or psychiatric onset in 92/162 (56.8%; 95% CI, 49.1%-64.2%). A narrative screen identified an explicit neurological or psychiatric symptom in 98/162 records (60.5%). Within the strict neurological-onset group, speech abnormality (64/84, 76.2%), tremor (59/84, 70.2%), limb motor abnormality (46/84, 54.8%), and drooling or swallowing difficulty (27/84, 32.1%) were most frequently recorded. The strict neurological-onset proportion ranged from 51.9% to 54.3% across sensitivity analyses. Available age, sex, chart-documented infection, and recorded vital status showed no clear between-group differences. None of 18 exploratory laboratory comparisons met the false-discovery-rate threshold of q < 0.05.\n\nNeurological onset and related symptom domains were frequently recorded in this clinical sample. Because the cohort was non-consecutive and lacked standardized neurological, psychiatric, imaging, and laboratory timepoints, these proportions do not estimate population prevalence and the laboratory analyses do not establish correlates. Consecutive prospective studies with standardized assessments are needed."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "Neurological onset and related symptom domains were frequently recorded in this clinical sample. Because the cohort was non-consecutive and lacked standardized neurological, psychiatric, imaging, and laboratory timepoints, these proportions do not estimate population prevalence and the laboratory analyses do not establish correlates. Consecutive prospective studies with standardized assessments are needed.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "cohort",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "public_mental_health",
+        "epidemiology"
+      ],
+      "mesh_major": [
+        "Liver Failure",
+        "Hepatolenticular Degeneration",
+        "Nervous System Diseases"
+      ],
+      "keywords": [
+        "Liver failure",
+        "Wilson disease",
+        "Retrospective Study",
+        "Clinical Phenotype",
+        "Neuroepidemiology",
+        "Psychiatric Onset",
+        "Neurological Onset"
+      ],
+      "relevance": {
+        "score": -3,
+        "signals": [
+          "strong_design",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156547",
+      "epmc_id": "43156547",
+      "source": "MED",
+      "pmid": "43156547",
+      "pmcid": "PMC13844683",
+      "doi": "10.3389/fpsyt.2026.1946163",
+      "title": "Developing and delivering digital mental health interventions for underserved groups: challenges, opportunities and key recommendations from three case studies.",
+      "authors": "Vernmark K, Aebersold M, Ailarova A, Amiri MA, Andersson G, Bjärtå A, David V, Demetry Y, Ferencic N, Geranmayeh A, Shahnavaz S, Zoellner V.",
+      "journal": "Frontiers in psychiatry",
+      "journal_abbrev": "Front Psychiatry",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fpsyt.2026.1946163",
+        "europepmc": "https://europepmc.org/article/MED/43156547",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844683",
+        "pdf": "https://europepmc.org/articles/PMC13844683?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "There is an escalating global need for the effective provision of mental health and psychosocial support (MHPSS), partly due to an increased number of armed conflicts and humanitarian emergencies. The lack of access to care leads to refugees and other underserved groups being left untreated and further marginalized. Digital mental health solutions hold significant potential and are increasingly recognized as key to expanding access to effective care globally. However, numerous challenges arise when developing and distributing digital interventions for underserved groups in different contexts."
+          },
+          {
+            "heading": "Objectives",
+            "text": "To examine how digital MHPSS interventions for underserved groups have been developed and delivered across three institutional contexts ( academic, non-profit, and intergovernmental ) and to derive key recommendations for the future development, delivery, and scale-up of digital MHPSS interventions."
+          },
+          {
+            "heading": "Methods",
+            "text": "A descriptive analysis of three illustrative cases of digital mental health interventions targeting refugees, migrants and underserved youth was conducted. Case data were contributed by representatives for the development and dissemination of each intervention. A structured consensus-based workshop procedure was used to synthesize practical experiences and lessons learned to develop recommendations for researchers, service providers, and decision makers."
+          },
+          {
+            "heading": "Results and conclusions",
+            "text": "The three cases illustrate how digital MHPSS interventions can be developed, delivered and implemented to increase access to mental health support for refugees, migrants, and underserved youth in different contexts. Across cases, shared experiences highlighted the importance of governance readiness, contextual adaptation, dissemination strategies, and workforce capacity, beyond technological infrastructure alone. Ten practice-informed key recommendations for the future advancement of the field are proposed highlighting real-world variability, system integration, activities for reach, safeguarding and anonymity, cultural adaptation of interventions, flexible workforce models, technical sustainability, long-term adoption, cross-sectorial collaboration, and research priorities."
+          }
+        ],
+        "text": "There is an escalating global need for the effective provision of mental health and psychosocial support (MHPSS), partly due to an increased number of armed conflicts and humanitarian emergencies. The lack of access to care leads to refugees and other underserved groups being left untreated and further marginalized. Digital mental health solutions hold significant potential and are increasingly recognized as key to expanding access to effective care globally. However, numerous challenges arise when developing and distributing digital interventions for underserved groups in different contexts.\n\nTo examine how digital MHPSS interventions for underserved groups have been developed and delivered across three institutional contexts ( academic, non-profit, and intergovernmental ) and to derive key recommendations for the future development, delivery, and scale-up of digital MHPSS interventions.\n\nA descriptive analysis of three illustrative cases of digital mental health interventions targeting refugees, migrants and underserved youth was conducted. Case data were contributed by representatives for the development and dissemination of each intervention. A structured consensus-based workshop procedure was used to synthesize practical experiences and lessons learned to develop recommendations for researchers, service providers, and decision makers.\n\nThe three cases illustrate how digital MHPSS interventions can be developed, delivered and implemented to increase access to mental health support for refugees, migrants, and underserved youth in different contexts. Across cases, shared experiences highlighted the importance of governance readiness, contextual adaptation, dissemination strategies, and workforce capacity, beyond technological infrastructure alone. Ten practice-informed key recommendations for the future advancement of the field are proposed highlighting real-world variability, system integration, activities for reach, safeguarding and anonymity, cultural adaptation of interventions, flexible workforce models, technical sustainability, long-term adoption, cross-sectorial collaboration, and research priorities."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "abstract_tail",
+        "text": "Across cases, shared experiences highlighted the importance of governance readiness, contextual adaptation, dissemination strategies, and workforce capacity, beyond technological infrastructure alone. Ten practice-informed key recommendations for the future advancement of the field are proposed highlighting real-world variability, system integration, activities for reach, safeguarding and anonymity, cultural adaptation of interventions, flexible workforce models, technical sustainability, long-term adoption, cross-sectorial collaboration, and research priorities.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "child_adolescent",
+        "digital"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Youth",
+        "Implementation",
+        "Refugees",
+        "Cross-border",
+        "Global Mental Health",
+        "Underserved Groups",
+        "Digital Mental Health",
+        "Digital Mhpss"
+      ],
+      "relevance": {
+        "score": -3,
+        "signals": [
+          "tags:1",
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156509",
+      "epmc_id": "43156509",
+      "source": "MED",
+      "pmid": "43156509",
+      "pmcid": "PMC13844554",
+      "doi": "10.3389/fdgth.2026.1960693",
+      "title": "Evaluation of a university-based mental health chat service: a prospective nested longitudinal design.",
+      "authors": "Rilveria JRC, Grepo LC, Villena PAC, Custodio BP, Lim PMQ, Rosales JVN.",
+      "journal": "Frontiers in digital health",
+      "journal_abbrev": "Front Digit Health",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fdgth.2026.1960693",
+        "europepmc": "https://europepmc.org/article/MED/43156509",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844554",
+        "pdf": "https://europepmc.org/articles/PMC13844554?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Introduction",
+            "text": "University students face growing mental health needs, yet many higher education institutions lack accessible, timely, and contextually responsive support systems. This study evaluated longitudinal changes in mental health outcomes during participation in a university-based, psychologist-supported mental health chat service."
+          },
+          {
+            "heading": "Methods",
+            "text": "A prospective nested longitudinal service-evaluation design was employed. A total of 121 students contributed 290 assessment records across Month 0 and up to three monthly follow-ups and were supported by 10 licensed psychologists. Multilevel mixed-effects models accounted for repeated assessments within students and students clustered within therapists. Primary models adjusted for message-frequency engagement indicators and concurrent external mental health supports; sensitivity analyses examined recruitment batch, post-baseline engagement, attrition assumptions, and DSM-5 domain-aligned scoring."
+          },
+          {
+            "heading": "Results",
+            "text": "In the primary maximum-likelihood mixed-effects models, mental well-being increased (B = 0.093 per month, p  = .003) and cross-cutting symptom-burden index decreased (B = -0.075 per month, p  = .005). Recruitment-batch adjustment produced nearly unchanged time coefficients. A DSM-5 domain-aligned count sensitivity analysis using participant-clustered negative-binomial generalized estimating equations likewise showed a significant decline in the expected number of domains meeting thresholds for further inquiry [incidence-rate ratio (IRR) = 0.914 per month, p  = .004]. However, the well-being finding was less robust after baseline: in analyses restricted to Months 1-3, the well-being slope was not statistically significant (B = 0.055, p  = .306), whereas symptom burden continued to decline (B = -0.111, p  = .016). Attrition sensitivity analyses further attenuated the estimates: inverse-probability weighting reduced the well-being time effect to statistical nonsignificance, and delta-adjusted tipping-point analyses showed that modest adverse departures from the missing-at-random assumption could eliminate statistical significance for both primary outcomes."
+          },
+          {
+            "heading": "Discussion",
+            "text": "The findings are consistent with longitudinal improvement during service participation, including under a DSM-5 domain-aligned sensitivity specification, but they do not establish causal effectiveness. High attrition, sensitivity to missing-not-at-random assumptions, the absence of a comparison condition, and limitations in the operationalization of engagement substantially qualify interpretation. Psychologist-supported chat services may nevertheless represent a potentially useful low-threshold component of university mental health systems that warrants controlled evaluation."
+          }
+        ],
+        "text": "University students face growing mental health needs, yet many higher education institutions lack accessible, timely, and contextually responsive support systems. This study evaluated longitudinal changes in mental health outcomes during participation in a university-based, psychologist-supported mental health chat service.\n\nA prospective nested longitudinal service-evaluation design was employed. A total of 121 students contributed 290 assessment records across Month 0 and up to three monthly follow-ups and were supported by 10 licensed psychologists. Multilevel mixed-effects models accounted for repeated assessments within students and students clustered within therapists. Primary models adjusted for message-frequency engagement indicators and concurrent external mental health supports; sensitivity analyses examined recruitment batch, post-baseline engagement, attrition assumptions, and DSM-5 domain-aligned scoring.\n\nIn the primary maximum-likelihood mixed-effects models, mental well-being increased (B = 0.093 per month, p  = .003) and cross-cutting symptom-burden index decreased (B = -0.075 per month, p  = .005). Recruitment-batch adjustment produced nearly unchanged time coefficients. A DSM-5 domain-aligned count sensitivity analysis using participant-clustered negative-binomial generalized estimating equations likewise showed a significant decline in the expected number of domains meeting thresholds for further inquiry [incidence-rate ratio (IRR) = 0.914 per month, p  = .004]. However, the well-being finding was less robust after baseline: in analyses restricted to Months 1-3, the well-being slope was not statistically significant (B = 0.055, p  = .306), whereas symptom burden continued to decline (B = -0.111, p  = .016). Attrition sensitivity analyses further attenuated the estimates: inverse-probability weighting reduced the well-being time effect to statistical nonsignificance, and delta-adjusted tipping-point analyses showed that modest adverse departures from the missing-at-random assumption could eliminate statistical significance for both primary outcomes.\n\nThe findings are consistent with longitudinal improvement during service participation, including under a DSM-5 domain-aligned sensitivity specification, but they do not establish causal effectiveness. High attrition, sensitivity to missing-not-at-random assumptions, the absence of a comparison condition, and limitations in the operationalization of engagement substantially qualify interpretation. Psychologist-supported chat services may nevertheless represent a potentially useful low-threshold component of university mental health systems that warrants controlled evaluation."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Discussion",
+        "text": "The findings are consistent with longitudinal improvement during service participation, including under a DSM-5 domain-aligned sensitivity specification, but they do not establish causal effectiveness. High attrition, sensitivity to missing-not-at-random assumptions, the absence of a comparison condition, and limitations in the operationalization of engagement substantially qualify interpretation. Psychologist-supported chat services may nevertheless represent a potentially useful low-threshold component of university mental health systems that warrants controlled evaluation.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": null,
+      "tags": [
+        "public_mental_health",
+        "digital",
+        "epidemiology"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Well-being",
+        "university students",
+        "Online Counseling",
+        "Digital Mental Health",
+        "Cross-cutting Symptoms",
+        "Chat-based Conversation"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156472",
+      "epmc_id": "43156472",
+      "source": "MED",
+      "pmid": "43156472",
+      "pmcid": "PMC13844518",
+      "doi": "10.3389/frhs.2026.1931577",
+      "title": "Goals and practical outcomes of adult community mental health care in Melbourne, Australia: a qualitative study with key clinicians.",
+      "authors": "Lakra V, Isaacs AN.",
+      "journal": "Frontiers in health services",
+      "journal_abbrev": "Front Health Serv",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/frhs.2026.1931577",
+        "europepmc": "https://europepmc.org/article/MED/43156472",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844518",
+        "pdf": "https://europepmc.org/articles/PMC13844518?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Introduction",
+            "text": "Community mental health [CMH] care is most effective when decisions on goals and treatment are negotiated between clinicians and their clients. Owing to a multitude of factors, outcomes of care can often fall short of identified goals. While clinical and social outcomes have been measured separately, practical real-world outcomes are rarely reported. The purpose of this study was to explore goals and outcomes of community mental health care from the perspective of key clinicians."
+          },
+          {
+            "heading": "Methods",
+            "text": "Underpinned by Qualitative Description, this qualitative study included focus groups with twenty-four key clinicians from four community mental health teams in Melbourne, Australia. Data were subjected to thematic analysis."
+          },
+          {
+            "heading": "Results",
+            "text": "The theme, goals of care included the codes: Stabilization of mental state, Reducing hospitalizations, Keeping them well and connected in the community, Finding employment and building a social circle, Building a sense of belonging and hope, Harm minimization, and Improving quality of life. The theme, outcomes of care included the codes: Achieving life goals, Living independently, Improved engagement, Symptom control, Institutionalization and Finding the right diagnosis."
+          },
+          {
+            "heading": "Discussion",
+            "text": "Goals of care are both clinical and recovery focused. Practical outcomes are influenced by several factors including those outside the scope of the service. Personal recovery is prioritised by key clinicians although client and environmental factors may preclude its achievement. Further research in other settings that includes both clinician and client perspectives will contribute to a better understanding of the evolving role of community mental health care."
+          }
+        ],
+        "text": "Community mental health [CMH] care is most effective when decisions on goals and treatment are negotiated between clinicians and their clients. Owing to a multitude of factors, outcomes of care can often fall short of identified goals. While clinical and social outcomes have been measured separately, practical real-world outcomes are rarely reported. The purpose of this study was to explore goals and outcomes of community mental health care from the perspective of key clinicians.\n\nUnderpinned by Qualitative Description, this qualitative study included focus groups with twenty-four key clinicians from four community mental health teams in Melbourne, Australia. Data were subjected to thematic analysis.\n\nThe theme, goals of care included the codes: Stabilization of mental state, Reducing hospitalizations, Keeping them well and connected in the community, Finding employment and building a social circle, Building a sense of belonging and hope, Harm minimization, and Improving quality of life. The theme, outcomes of care included the codes: Achieving life goals, Living independently, Improved engagement, Symptom control, Institutionalization and Finding the right diagnosis.\n\nGoals of care are both clinical and recovery focused. Practical outcomes are influenced by several factors including those outside the scope of the service. Personal recovery is prioritised by key clinicians although client and environmental factors may preclude its achievement. Further research in other settings that includes both clinician and client perspectives will contribute to a better understanding of the evolving role of community mental health care."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Discussion",
+        "text": "Goals of care are both clinical and recovery focused. Practical outcomes are influenced by several factors including those outside the scope of the service. Personal recovery is prioritised by key clinicians although client and environmental factors may preclude its achievement. Further research in other settings that includes both clinician and client perspectives will contribute to a better understanding of the evolving role of community mental health care.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": {
+        "id": "qualitative",
+        "confidence": "heuristic"
+      },
+      "sample_size": null,
+      "tags": [
+        "public_mental_health"
+      ],
+      "mesh_major": [],
+      "keywords": [
+        "Health care",
+        "Outcome Assessment",
+        "Case Management",
+        "Community Mental Health Services",
+        "Case Managers",
+        "Assertive Community Treatment",
+        "Personal Recovery",
+        "Clinical Case Management"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    },
+    {
+      "key": "MED:43156637",
+      "epmc_id": "43156637",
+      "source": "MED",
+      "pmid": "43156637",
+      "pmcid": "PMC13844509",
+      "doi": "10.3389/fpubh.2026.1954513",
+      "title": "Measurement-aware symptom heterogeneity and explainable concurrent symptom-burden classification among university students: a two-site study in China.",
+      "authors": "Liu Y, Zhuang Z.",
+      "journal": "Frontiers in public health",
+      "journal_abbrev": "Front Public Health",
+      "pub_year": 2026,
+      "first_publication_date": "2026-11-24",
+      "first_index_date": "2026-12-09",
+      "pub_types": [
+        "research-article",
+        "Journal Article"
+      ],
+      "language": "eng",
+      "is_preprint": false,
+      "open_access": {
+        "status": "verified",
+        "license": "cc by",
+        "license_label": "CC BY",
+        "source": "europepmc",
+        "checked_at": "2026-12-10T01:40:52Z"
+      },
+      "links": {
+        "doi": "https://doi.org/10.3389/fpubh.2026.1954513",
+        "europepmc": "https://europepmc.org/article/MED/43156637",
+        "fulltext_html": "https://europepmc.org/articles/PMC13844509",
+        "pdf": "https://europepmc.org/articles/PMC13844509?pdf=render"
+      },
+      "abstract": {
+        "lang": "en",
+        "structured": true,
+        "truncated": false,
+        "sections": [
+          {
+            "heading": "Background",
+            "text": "University mental-health programs need low-burden assessments that preserve information beyond the total score. We evaluated continuous symptom heterogeneity and the burden-performance trade-off in concurrent questionnaire classification."
+          },
+          {
+            "heading": "Methods",
+            "text": "This secondary analysis used a publicly available dataset from two Chinese university sites. The primary sample retained one record from each set of completely identical rows ( n = 13,404). Ordered confirmatory factor analysis (CFA), within-site loading stability, and ordinal differential item functioning (DIF) were used to assess measurement limitations. General distress was defined by the first principal component of nine standardized Symptom Checklist-90 (SCL-90) domain scores; symptom specificity was the exactly orthogonal residual and was analyzed continuously. A study-defined, outcome-independent 27-item panel was compared with an unweighted item sum, Logistic Regression, Elastic-Net, Random Forest, eXtreme Gradient Boosting (XGBoost), Categorical Boosting (CatBoost), an Explainable Boosting Machine (EBM), and a soft-voting ensemble for classifying a concurrent 63-item criterion. Validation comprised bidirectional site transfer, pooled cross-validation, four quality samples, calibration, decision curves, and conditional bootstrap intervals. The workflow was reapplied to an independent United Kingdom (UK) dataset with different measures."
+          },
+          {
+            "heading": "Results",
+            "text": "Cross-site invariance was not established because the re-identified configural CFA did not converge. Fifty-nine of 90 items met a statistical-plus-practical DIF review rule, identifying items for further review rather than establishing bias. The general axis explained 74.8% of domain-score variance, and residual dot products with that axis were numerically zero. In pooled five-fold validation, the unweighted sum achieved Area Under the Receiver Operating Characteristic (AUROC) curve 0.978 [95% confidence interval (CI): 0.976-0.980] and Area Under the Precision-Recall Curve (AUPRC) 0.927 (0.920-0.934); Elastic-Net, EBM, and the ensemble achieved AUROCs of 0.981, 0.981, and 0.981 and AUPRCs of 0.941, 0.942, and 0.943. The UK analysis supported workflow reapplication rather than validation of the Chinese panel."
+          },
+          {
+            "heading": "Conclusion",
+            "text": "Aggregate symptom burden accounted for the majority of the discrimination, with modest incremental gains in ranking from fitted models. The findings support concurrent cross-site mapping and a continuous severity-plus-specificity description. Clinical, prognostic, regional-comparison, and operational applications require independent validation."
+          }
+        ],
+        "text": "University mental-health programs need low-burden assessments that preserve information beyond the total score. We evaluated continuous symptom heterogeneity and the burden-performance trade-off in concurrent questionnaire classification.\n\nThis secondary analysis used a publicly available dataset from two Chinese university sites. The primary sample retained one record from each set of completely identical rows ( n = 13,404). Ordered confirmatory factor analysis (CFA), within-site loading stability, and ordinal differential item functioning (DIF) were used to assess measurement limitations. General distress was defined by the first principal component of nine standardized Symptom Checklist-90 (SCL-90) domain scores; symptom specificity was the exactly orthogonal residual and was analyzed continuously. A study-defined, outcome-independent 27-item panel was compared with an unweighted item sum, Logistic Regression, Elastic-Net, Random Forest, eXtreme Gradient Boosting (XGBoost), Categorical Boosting (CatBoost), an Explainable Boosting Machine (EBM), and a soft-voting ensemble for classifying a concurrent 63-item criterion. Validation comprised bidirectional site transfer, pooled cross-validation, four quality samples, calibration, decision curves, and conditional bootstrap intervals. The workflow was reapplied to an independent United Kingdom (UK) dataset with different measures.\n\nCross-site invariance was not established because the re-identified configural CFA did not converge. Fifty-nine of 90 items met a statistical-plus-practical DIF review rule, identifying items for further review rather than establishing bias. The general axis explained 74.8% of domain-score variance, and residual dot products with that axis were numerically zero. In pooled five-fold validation, the unweighted sum achieved Area Under the Receiver Operating Characteristic (AUROC) curve 0.978 [95% confidence interval (CI): 0.976-0.980] and Area Under the Precision-Recall Curve (AUPRC) 0.927 (0.920-0.934); Elastic-Net, EBM, and the ensemble achieved AUROCs of 0.981, 0.981, and 0.981 and AUPRCs of 0.941, 0.942, and 0.943. The UK analysis supported workflow reapplication rather than validation of the Chinese panel.\n\nAggregate symptom burden accounted for the majority of the discrimination, with modest incremental gains in ranking from fitted models. The findings support concurrent cross-site mapping and a continuous severity-plus-specificity description. Clinical, prognostic, regional-comparison, and operational applications require independent validation."
+      },
+      "summary": {
+        "origin": "authors",
+        "lang": "en",
+        "section": "Conclusion",
+        "text": "Aggregate symptom burden accounted for the majority of the discrimination, with modest incremental gains in ranking from fitted models. The findings support concurrent cross-site mapping and a continuous severity-plus-specificity description. Clinical, prognostic, regional-comparison, and operational applications require independent validation.",
+        "truncated": false
+      },
+      "ai_summary": null,
+      "study_design": null,
+      "sample_size": {
+        "value": 13404,
+        "confidence": "heuristic"
+      },
+      "tags": [
+        "public_mental_health",
+        "digital"
+      ],
+      "mesh_major": [
+        "Students",
+        "Symptom Burden"
+      ],
+      "keywords": [
+        "calibration",
+        "Measurement Invariance",
+        "Public Health Screening",
+        "Symptom Heterogeneity",
+        "Explainable Machine Learning",
+        "University Student Mental Health",
+        "Concurrent Classification"
+      ],
+      "relevance": {
+        "score": -4,
+        "signals": [
+          "weak_topic"
+        ]
+      },
+      "discovered_via": [
+        "europepmc",
+        "pubmed"
+      ]
+    }
+  ]
+}
