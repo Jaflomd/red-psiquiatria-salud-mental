@@ -2,7 +2,7 @@
   "schema_version": 1,
   "date": "2026-12-10",
   "timezone": "America/Lima",
-  "fetched_at": "2026-12-11T01:33:38Z",
+  "fetched_at": "2026-12-12T01:31:03Z",
   "source": {
     "name": "Europe PMC + PubMed",
     "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
@@ -21,8 +21,8 @@
       "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
       "date_field": "edat",
       "query": "((\"mental health\"[Title/Abstract] OR \"mental illness\"[Title/Abstract] OR \"mental disorder\"[Title/Abstract] OR psychiatry[Title/Abstract] OR psychiatric[Title/Abstract] OR psychosis[Title/Abstract] OR psychotic[Title/Abstract] OR schizophrenia[Title/Abstract] OR schizophrenic[Title/Abstract] OR \"major depressive\"[Title/Abstract] OR suicide[Title/Abstract] OR suicidal[Title/Abstract] OR \"bipolar disorder\"[Title/Abstract] OR \"borderline personality\"[Title/Abstract] OR \"attention deficit\"[Title/Abstract] OR ADHD[Title/Abstract] OR \"alcohol use disorder\"[Title/Abstract] OR \"substance use disorder\"[Title/Abstract] OR \"eating disorder\"[Title/Abstract] OR \"post-traumatic stress\"[Title/Abstract] OR PTSD[Title/Abstract] OR \"obsessive-compulsive\"[Title/Abstract] OR \"self-harm\"[Title/Abstract]) OR (\"JAMA Psychiatry\"[Journal] OR \"World Psychiatry\"[Journal] OR \"Schizophrenia Bulletin\"[Journal] OR \"Bipolar Disorders\"[Journal] OR \"Depression and Anxiety\"[Journal] OR \"Journal of Affective Disorders\"[Journal] OR \"Psychological Medicine\"[Journal] OR \"Acta Psychiatrica Scandinavica\"[Journal] OR \"American Journal of Psychiatry\"[Journal] OR \"Molecular Psychiatry\"[Journal] OR \"BMC Psychiatry\"[Journal] OR \"Frontiers in Psychiatry\"[Journal] OR \"General Psychiatry\"[Journal] OR \"BJPsych Open\"[Journal] OR \"Journal of Psychiatric Research\"[Journal] OR \"Comprehensive Psychiatry\"[Journal] OR \"European Psychiatry\"[Journal] OR \"Social Psychiatry and Psychiatric Epidemiology\"[Journal]) OR (\"2215-0366\"[ISSN] OR \"0007-1250\"[ISSN]) OR (Peru[Title/Abstract] AND (depression[Title/Abstract] OR anxiety[Title/Abstract] OR \"mental disorders\"[Title/Abstract] OR alcohol[Title/Abstract]))) NOT (\"Editorial\"[Publication Type] OR \"Comment\"[Publication Type] OR \"Letter\"[Publication Type] OR \"Published Erratum\"[Publication Type] OR \"Retracted Publication\"[Publication Type] OR \"Retraction of Publication\"[Publication Type] OR \"News\"[Publication Type])",
-      "hit_count": 219,
-      "unresolved_in_europepmc": 56
+      "hit_count": 270,
+      "unresolved_in_europepmc": 0
     }
   },
   "items": [
@@ -52,7 +52,7 @@
         "license": "cc by-nc-nd",
         "license_label": "CC BY-NC-ND",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -120,7 +120,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -183,7 +183,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -248,7 +248,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -310,7 +310,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -373,7 +373,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -439,7 +439,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -508,7 +508,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -574,7 +574,7 @@
         "license": "cc by-nc-nd",
         "license_label": "CC BY-NC-ND",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -639,7 +639,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -704,7 +704,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -768,7 +768,7 @@
         "license": "cc by-nc-nd",
         "license_label": "CC BY-NC-ND",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -831,7 +831,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -894,7 +894,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -949,7 +949,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1007,7 +1007,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1072,7 +1072,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1135,7 +1135,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1201,7 +1201,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1261,7 +1261,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1324,7 +1324,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1387,7 +1387,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1448,7 +1448,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1514,7 +1514,7 @@
         "license": "cc by-nc-nd",
         "license_label": "CC BY-NC-ND",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1576,7 +1576,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1636,7 +1636,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1694,7 +1694,7 @@
         "license": "cc by-nc-sa",
         "license_label": "CC BY-NC-SA",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1751,7 +1751,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1810,7 +1810,7 @@
         "license": "cc by-nc-nd",
         "license_label": "CC BY-NC-ND",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1873,7 +1873,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1934,7 +1934,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -1997,7 +1997,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2060,7 +2060,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2121,7 +2121,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2182,7 +2182,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2247,7 +2247,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2310,7 +2310,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2371,7 +2371,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2431,7 +2431,7 @@
         "license": "cc by-nc-nd",
         "license_label": "CC BY-NC-ND",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2491,7 +2491,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2545,7 +2545,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2608,7 +2608,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2673,7 +2673,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2736,7 +2736,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2791,7 +2791,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2850,7 +2850,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2912,7 +2912,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -2971,7 +2971,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3028,7 +3028,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3096,7 +3096,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3154,7 +3154,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3219,7 +3219,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3280,7 +3280,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3337,7 +3337,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3394,7 +3394,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3446,7 +3446,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3500,7 +3500,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3562,7 +3562,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3624,7 +3624,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3687,7 +3687,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3746,7 +3746,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3804,7 +3804,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
@@ -3870,7 +3870,7 @@
         "license": "cc by",
         "license_label": "CC BY",
         "source": "europepmc",
-        "checked_at": "2026-12-11T01:33:38Z"
+        "checked_at": "2026-12-12T01:31:02Z"
       },
       "links": {
         "doi": null,
